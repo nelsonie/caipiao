@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-11-28T19:10:05Z'
+last_updated_utc: '2026-11-28T19:20:29Z'
 total_matches: 33
 leagues_covered:
 - 南美解放者杯
