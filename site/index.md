@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-11-29T20:00:05Z'
+last_updated_utc: '2026-11-29T20:10:07Z'
 total_matches: 8
 leagues_covered:
 - 巴西甲级联赛
