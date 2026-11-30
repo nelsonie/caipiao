@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-11-30T19:50:05Z'
+last_updated_utc: '2026-11-30T20:00:06Z'
 total_matches: 3
 leagues_covered:
 - 葡萄牙超级联赛
