@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-02T18:20:07Z'
+last_updated_utc: '2026-12-02T18:30:06Z'
 total_matches: 10
 leagues_covered:
 - 德国杯
