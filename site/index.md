@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-03T02:50:06Z'
-total_matches: 1
-leagues_covered:
-- 英格兰超级联赛
+last_updated_utc: '2026-12-03T03:00:05Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 英格兰超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 4002 | 2026-12-04 星期五 | 托特纳姆热刺 vs 富勒姆 | 2.90/3.35/2.02 | [1420439](matches/1420439.md) |
