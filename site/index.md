@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-03T00:20:06Z'
+last_updated_utc: '2026-12-03T00:30:05Z'
 total_matches: 1
 leagues_covered:
 - 英格兰超级联赛
