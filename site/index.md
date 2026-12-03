@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-03T03:40:06Z'
+last_updated_utc: '2026-12-03T03:50:06Z'
 total_matches: 4
 leagues_covered:
 - 亚洲冠军乙级联赛
