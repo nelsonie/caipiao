@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-04T07:00:11Z",
+  "last_updated_utc": "2026-12-04T07:10:10Z",
   "matches": [
     {
       "xml_id": "2043233",
@@ -650,6 +650,24 @@
       "away_team_id": "786"
     },
     {
+      "xml_id": "2043285",
+      "matchnum": "7015",
+      "date": "2026-12-06",
+      "dayofweek": "星期天",
+      "league": "葡萄牙超级联赛",
+      "home": "阿马多拉",
+      "away": "吉维森特",
+      "spf_win": "1.46",
+      "spf_draw": "3.80",
+      "spf_lost": "5.25",
+      "spf_updated": "2026-12-04 10:02:31",
+      "gameid": "1438220",
+      "kickoff_cst": "2026-12-06 23:30",
+      "matchnum_label": "周日015",
+      "home_team_id": "551",
+      "away_team_id": "1263"
+    },
+    {
       "xml_id": "2043287",
       "matchnum": "7017",
       "date": "2026-12-07",
@@ -702,6 +720,24 @@
       "matchnum_label": "周日021",
       "home_team_id": "1064",
       "away_team_id": "1134"
+    },
+    {
+      "xml_id": "2043292",
+      "matchnum": "7022",
+      "date": "2026-12-07",
+      "dayofweek": "星期一",
+      "league": "西班牙甲级联赛",
+      "home": "马德里竞技",
+      "away": "皇家贝蒂斯",
+      "spf_win": "2.40",
+      "spf_draw": "3.48",
+      "spf_lost": "2.30",
+      "spf_updated": "2026-12-04 10:02:31",
+      "gameid": "1428273",
+      "kickoff_cst": "2026-12-07 04:00",
+      "matchnum_label": "周日022",
+      "home_team_id": "1046",
+      "away_team_id": "673"
     }
   ]
 }
