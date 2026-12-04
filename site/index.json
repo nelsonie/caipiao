@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-04T07:50:10Z",
+  "last_updated_utc": "2026-12-04T08:00:17Z",
   "matches": [
     {
       "xml_id": "2043233",
@@ -117,10 +117,10 @@
       "league": "意大利甲级联赛",
       "home": "博洛尼亚",
       "away": "罗马",
-      "spf_win": "2.28",
+      "spf_win": "2.23",
       "spf_draw": "3.24",
-      "spf_lost": "2.55",
-      "spf_updated": "2026-12-04 11:02:38",
+      "spf_lost": "2.62",
+      "spf_updated": "2026-12-04 15:51:26",
       "gameid": "1414273",
       "kickoff_cst": "2026-12-05 03:45",
       "matchnum_label": "周五007",
@@ -632,24 +632,6 @@
       "away_team_id": "997"
     },
     {
-      "xml_id": "2043284",
-      "matchnum": "7014",
-      "date": "2026-12-06",
-      "dayofweek": "星期天",
-      "league": "德国甲级联赛",
-      "home": "沙尔克04",
-      "away": "多特蒙德",
-      "spf_win": "2.20",
-      "spf_draw": "3.55",
-      "spf_lost": "2.48",
-      "spf_updated": "2026-12-04 10:02:31",
-      "gameid": "1428715",
-      "kickoff_cst": "2026-12-06 22:30",
-      "matchnum_label": "周日014",
-      "home_team_id": "478",
-      "away_team_id": "786"
-    },
-    {
       "xml_id": "2043285",
       "matchnum": "7015",
       "date": "2026-12-06",
@@ -666,24 +648,6 @@
       "matchnum_label": "周日015",
       "home_team_id": "551",
       "away_team_id": "1263"
-    },
-    {
-      "xml_id": "2043287",
-      "matchnum": "7017",
-      "date": "2026-12-07",
-      "dayofweek": "星期一",
-      "league": "德国甲级联赛",
-      "home": "埃尔沃斯堡",
-      "away": "斯图加特",
-      "spf_win": "1.85",
-      "spf_draw": "3.90",
-      "spf_lost": "2.92",
-      "spf_updated": "2026-12-04 10:02:31",
-      "gameid": "1428716",
-      "kickoff_cst": "2026-12-07 00:30",
-      "matchnum_label": "周日017",
-      "home_team_id": "1862",
-      "away_team_id": "1195"
     }
   ]
 }
