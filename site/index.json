@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-05T11:10:18Z",
+  "last_updated_utc": "2026-12-05T11:20:19Z",
   "matches": [
     {
       "xml_id": "2043248",
@@ -668,24 +668,6 @@
       "away_team_id": "786"
     },
     {
-      "xml_id": "2043285",
-      "matchnum": "7015",
-      "date": "2026-12-06",
-      "dayofweek": "星期天",
-      "league": "葡萄牙超级联赛",
-      "home": "阿马多拉",
-      "away": "吉维森特",
-      "spf_win": "1.46",
-      "spf_draw": "3.80",
-      "spf_lost": "5.25",
-      "spf_updated": "2026-12-04 10:02:31",
-      "gameid": "1438220",
-      "kickoff_cst": "2026-12-06 23:30",
-      "matchnum_label": "周日015",
-      "home_team_id": "551",
-      "away_team_id": "1263"
-    },
-    {
       "xml_id": "2043286",
       "matchnum": "7016",
       "date": "2026-12-07",
@@ -702,78 +684,6 @@
       "matchnum_label": "周日016",
       "home_team_id": "1238",
       "away_team_id": "554"
-    },
-    {
-      "xml_id": "2043291",
-      "matchnum": "7021",
-      "date": "2026-12-07",
-      "dayofweek": "星期一",
-      "league": "法国甲级联赛",
-      "home": "马赛",
-      "away": "尼斯",
-      "spf_win": "3.10",
-      "spf_draw": "3.75",
-      "spf_lost": "1.82",
-      "spf_updated": "2026-12-04 10:02:31",
-      "gameid": "1415188",
-      "kickoff_cst": "2026-12-07 03:45",
-      "matchnum_label": "周日021",
-      "home_team_id": "1064",
-      "away_team_id": "1134"
-    },
-    {
-      "xml_id": "2043295",
-      "matchnum": "1003",
-      "date": "2026-12-08",
-      "dayofweek": "星期二",
-      "league": "法国乙级联赛",
-      "home": "罗德兹",
-      "away": "兰斯",
-      "spf_win": "1.49",
-      "spf_draw": "4.10",
-      "spf_lost": "4.45",
-      "spf_updated": "2026-12-05 09:37:01",
-      "gameid": "1416976",
-      "kickoff_cst": "2026-12-08 03:45",
-      "matchnum_label": "周一003",
-      "home_team_id": "2155",
-      "away_team_id": "975"
-    },
-    {
-      "xml_id": "2043296",
-      "matchnum": "1004",
-      "date": "2026-12-08",
-      "dayofweek": "星期二",
-      "league": "西班牙甲级联赛",
-      "home": "塞维利亚",
-      "away": "马拉加",
-      "spf_win": "2.15",
-      "spf_draw": "3.27",
-      "spf_lost": "2.71",
-      "spf_updated": "2026-12-05 09:37:01",
-      "gameid": "1428279",
-      "kickoff_cst": "2026-12-08 04:00",
-      "matchnum_label": "周一004",
-      "home_team_id": "464",
-      "away_team_id": "1056"
-    },
-    {
-      "xml_id": "2043297",
-      "matchnum": "1005",
-      "date": "2026-12-08",
-      "dayofweek": "星期二",
-      "league": "葡萄牙超级联赛",
-      "home": "阿尔维卡",
-      "away": "摩雷伦斯",
-      "spf_win": "3.50",
-      "spf_draw": "3.35",
-      "spf_lost": "1.81",
-      "spf_updated": "2026-12-05 09:37:01",
-      "gameid": "1438215",
-      "kickoff_cst": "2026-12-08 04:15",
-      "matchnum_label": "周一005",
-      "home_team_id": "577",
-      "away_team_id": "1110"
     }
   ]
 }
