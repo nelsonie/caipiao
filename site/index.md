@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-06T14:00:08Z'
+last_updated_utc: '2026-12-06T14:10:07Z'
 total_matches: 27
 leagues_covered:
 - 巴西杯
