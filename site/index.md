@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-08T05:50:05Z'
+last_updated_utc: '2026-12-08T06:00:07Z'
 total_matches: 17
 leagues_covered:
 - 欧洲冠军联赛
