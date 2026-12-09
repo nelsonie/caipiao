@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-09T03:10:07Z'
+last_updated_utc: '2026-12-09T03:20:06Z'
 total_matches: 18
 leagues_covered:
 - 杯赛
