@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-09T21:30:05Z'
+last_updated_utc: '2026-12-09T21:40:06Z'
 total_matches: 8
 leagues_covered:
 - 欧罗巴联赛
