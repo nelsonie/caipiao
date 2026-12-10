@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-10T03:10:04Z'
+last_updated_utc: '2026-12-10T03:20:07Z'
 total_matches: 10
 leagues_covered:
 - 欧洲协会联赛
