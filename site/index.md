@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-10T16:00:07Z'
+last_updated_utc: '2026-12-10T16:10:07Z'
 total_matches: 18
 leagues_covered:
 - 德国乙级联赛
