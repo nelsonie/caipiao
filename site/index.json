@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-12T17:00:08Z",
+  "last_updated_utc": "2026-12-12T17:10:07Z",
   "matches": [
     {
       "xml_id": "2043417",
@@ -558,24 +558,6 @@
       "matchnum_label": "周一006",
       "home_team_id": "678",
       "away_team_id": "719"
-    },
-    {
-      "xml_id": "2043449",
-      "matchnum": "6014",
-      "date": "2026-12-13",
-      "dayofweek": "星期天",
-      "league": "杯赛",
-      "home": "帕尔梅拉斯",
-      "away": "马姆洛迪日落",
-      "spf_win": "2.27",
-      "spf_draw": "2.95",
-      "spf_lost": "2.78",
-      "spf_updated": "2026-12-12 22:02:19",
-      "gameid": "2297226",
-      "kickoff_cst": "2026-12-13 01:00",
-      "matchnum_label": "周六014",
-      "home_team_id": "1567",
-      "away_team_id": "2822"
     }
   ]
 }
