@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-13T22:40:06Z'
+last_updated_utc: '2026-12-13T22:50:12Z'
 total_matches: 5
 leagues_covered:
 - 意大利甲级联赛
