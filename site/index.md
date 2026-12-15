@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-15T02:50:06Z'
-total_matches: 1
-leagues_covered:
-- 澳大利亚超级联赛
+last_updated_utc: '2026-12-15T03:00:06Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 澳大利亚超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 2001 | 2026-12-15 星期二 | 阿德莱德联 vs 布里斯班狮吼 | 3.77/3.95/1.61 | [1450955](matches/1450955.md) |
