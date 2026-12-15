@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-15T06:50:06Z'
+last_updated_utc: '2026-12-15T07:00:07Z'
 total_matches: 6
 leagues_covered:
 - 意大利杯
