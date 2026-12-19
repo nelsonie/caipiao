@@ -24,7 +24,7 @@
       "lost": "3.05",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T11:50:18Z"
+    "fetched_at_utc": "2026-12-19T12:00:18Z"
   },
   "shuju": {
     "title": "佛罗伦萨VS博洛尼亚(2026/2027意甲)-数据分析-500彩票网",
@@ -748,6 +748,22 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.870↓",
+        "handicap": "平手/半球",
+        "away_water": "0.920↑",
+        "time": "12-19 19:54"
+      },
+      "init": {
+        "home_water": "0.950",
+        "handicap": "平手/半球",
+        "away_water": "0.840",
+        "time": "12-12 20:03"
+      }
+    },
+    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -761,22 +777,6 @@
         "handicap": "平手",
         "away_water": "1.300",
         "time": "12-07 05:39"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.880↓",
-        "handicap": "平手/半球",
-        "away_water": "0.910↑",
-        "time": "12-19 19:45"
-      },
-      "init": {
-        "home_water": "0.950",
-        "handicap": "平手/半球",
-        "away_water": "0.840",
-        "time": "12-12 20:03"
       }
     },
     {
