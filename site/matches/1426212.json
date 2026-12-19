@@ -8,14 +8,14 @@
     "away": "西汉姆联",
     "kickoff_cst": "2026-12-19 20:30",
     "spf": {
-      "win": "1.50",
-      "draw": "3.95",
-      "lost": "4.55"
+      "win": "1.48",
+      "draw": "4.00",
+      "lost": "4.70"
     },
     "asia_main": {
       "handicap": "平手升",
       "home_water": "0.910↑",
-      "away_water": "0.800↓",
+      "away_water": "0.730↓",
       "company": "威***"
     },
     "euro_main": {
@@ -24,7 +24,7 @@
       "lost": "2.14",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T08:10:10Z"
+    "fetched_at_utc": "2026-12-19T08:20:10Z"
   },
   "shuju": {
     "title": "伯明翰VS西汉姆联(2026/2027英冠)-数据分析-500彩票网",
@@ -621,8 +621,8 @@
       "live": {
         "home_water": "0.910↑",
         "handicap": "平手升",
-        "away_water": "0.800↓",
-        "time": "12-19 04:10"
+        "away_water": "0.730↓",
+        "time": "12-19 16:11"
       },
       "init": {
         "home_water": "0.670",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.950↓",
-        "handicap": "平手",
-        "away_water": "0.780↑",
-        "time": "12-18 21:51"
-      },
-      "init": {
-        "home_water": "0.990",
-        "handicap": "平手",
-        "away_water": "0.760",
-        "time": "12-12 20:45"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "0.760",
         "time": "12-14 15:24"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.950↓",
+        "handicap": "平手",
+        "away_water": "0.780↑",
+        "time": "12-18 21:51"
+      },
+      "init": {
+        "home_water": "0.990",
+        "handicap": "平手",
+        "away_water": "0.760",
+        "time": "12-12 20:45"
       }
     },
     {
