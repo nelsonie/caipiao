@@ -24,7 +24,7 @@
       "lost": "3.65",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T06:10:11Z"
+    "fetched_at_utc": "2026-12-19T06:20:11Z"
   },
   "shuju": {
     "title": "美因茨VS科隆(2026/2027德甲)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "1.030↑",
+        "home_water": "1.050↑",
         "handicap": "半球降",
-        "away_water": "0.830↓",
-        "time": "12-19 14:08"
+        "away_water": "0.800↓",
+        "time": "12-19 14:11"
       },
       "init": {
         "home_water": "0.930",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "1.020↑",
-        "handicap": "半球降",
-        "away_water": "0.790↓",
-        "time": "12-19 13:32"
-      },
-      "init": {
-        "home_water": "0.990",
-        "handicap": "半球/一球",
-        "away_water": "0.810",
-        "time": "12-07 22:46"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "一球/球半",
         "away_water": "0.610",
         "time": "12-07 05:43"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "1.020↑",
+        "handicap": "半球降",
+        "away_water": "0.790↓",
+        "time": "12-19 13:32"
+      },
+      "init": {
+        "home_water": "0.990",
+        "handicap": "半球/一球",
+        "away_water": "0.810",
+        "time": "12-07 22:46"
       }
     },
     {
