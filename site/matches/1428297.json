@@ -24,7 +24,7 @@
       "lost": "1.97",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T03:30:17Z"
+    "fetched_at_utc": "2026-12-19T03:40:18Z"
   },
   "shuju": {
     "title": "奥萨苏纳VS比利亚雷亚尔(2026/2027西甲)-数据分析-500彩票网",
@@ -753,22 +753,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.920↓",
-        "handicap": "受平手/半球降",
-        "away_water": "0.880↑",
-        "time": "12-19 10:07"
-      },
-      "init": {
-        "home_water": "0.980",
-        "handicap": "平手",
-        "away_water": "0.820",
-        "time": "12-07 05:45"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -782,6 +766,22 @@
         "handicap": "平手",
         "away_water": "0.900",
         "time": "12-07 05:38"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.920↓",
+        "handicap": "受平手/半球降",
+        "away_water": "0.880↑",
+        "time": "12-19 10:07"
+      },
+      "init": {
+        "home_water": "0.980",
+        "handicap": "平手",
+        "away_water": "0.820",
+        "time": "12-07 05:45"
       }
     },
     {
@@ -836,10 +836,10 @@
       "cid": "122",
       "company": "香***",
       "live": {
-        "home_water": "0.960",
+        "home_water": "0.980↑",
         "handicap": "受平手/半球",
-        "away_water": "0.810",
-        "time": "12-17 19:31"
+        "away_water": "0.820↑",
+        "time": "12-19 11:36"
       },
       "init": {
         "home_water": "0.960",
@@ -1097,7 +1097,7 @@
     {
       "cid": "3",
       "company": "B*****",
-      "time": "2026-12-19 09:51:41",
+      "time": "2026-12-19 11:27:18",
       "odds": {
         "live": [
           "2.90",
