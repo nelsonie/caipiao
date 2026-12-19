@@ -24,7 +24,7 @@
       "lost": "10.20",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T06:40:14Z"
+    "fetched_at_utc": "2026-12-19T06:50:13Z"
   },
   "shuju": {
     "title": "曼彻斯特城VS赫尔城(2026/2027英超)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.970↑",
-        "handicap": "两球升",
-        "away_water": "0.870↓",
-        "time": "12-19 14:07"
-      },
-      "init": {
-        "home_water": "0.680",
-        "handicap": "球半",
-        "away_water": "1.390",
-        "time": "12-06 01:31"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "两球",
         "away_water": "0.810",
         "time": "12-06 02:32"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.970↑",
+        "handicap": "两球升",
+        "away_water": "0.870↓",
+        "time": "12-19 14:07"
+      },
+      "init": {
+        "home_water": "0.680",
+        "handicap": "球半",
+        "away_water": "1.390",
+        "time": "12-06 01:31"
       }
     },
     {
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "1.020↑",
+        "home_water": "1.030↑",
         "handicap": "两球",
-        "away_water": "0.900↑",
-        "time": "12-19 14:09"
+        "away_water": "0.890",
+        "time": "12-19 14:48"
       },
       "init": {
         "home_water": "0.990",
@@ -843,10 +843,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.950↓",
+        "home_water": "0.960↓",
         "handicap": "两球",
         "away_water": "0.850↑",
-        "time": "12-19 14:27"
+        "time": "12-19 14:47"
       },
       "init": {
         "home_water": "0.980",
