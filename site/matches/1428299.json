@@ -24,7 +24,7 @@
       "lost": "5.20",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T04:30:09Z"
+    "fetched_at_utc": "2026-12-19T04:40:11Z"
   },
   "shuju": {
     "title": "塞维利亚VS桑坦德竞技(2026/2027西甲)-数据分析-500彩票网",
@@ -748,22 +748,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "1.000↑",
-        "handicap": "一球/球半升",
-        "away_water": "0.800↓",
-        "time": "12-19 11:57"
-      },
-      "init": {
-        "home_water": "0.780",
-        "handicap": "一球",
-        "away_water": "1.030",
-        "time": "12-07 05:45"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -777,6 +761,22 @@
         "handicap": "半球/一球",
         "away_water": "1.370",
         "time": "12-07 05:38"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "1.000↑",
+        "handicap": "一球/球半升",
+        "away_water": "0.800↓",
+        "time": "12-19 11:57"
+      },
+      "init": {
+        "home_water": "0.780",
+        "handicap": "一球",
+        "away_water": "1.030",
+        "time": "12-07 05:45"
       }
     },
     {
@@ -865,8 +865,8 @@
       "live": {
         "home_water": "0.970↑",
         "handicap": "一球/球半升",
-        "away_water": "0.830↓",
-        "time": "12-19 12:07"
+        "away_water": "0.840↓",
+        "time": "12-19 12:36"
       },
       "init": {
         "home_water": "0.780",
