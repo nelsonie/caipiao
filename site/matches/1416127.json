@@ -24,7 +24,7 @@
       "lost": "5.60",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-19T06:30:17Z"
+    "fetched_at_utc": "2026-12-19T06:40:18Z"
   },
   "shuju": {
     "title": "奈梅亨VS海牙(2026/2027荷甲)-数据分析-500彩票网",
@@ -748,22 +748,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.940↑",
-        "handicap": "一球/球半升",
-        "away_water": "0.850↓",
-        "time": "12-19 14:10"
-      },
-      "init": {
-        "home_water": "0.800",
-        "handicap": "一球",
-        "away_water": "1.000",
-        "time": "12-12 23:08"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -777,6 +761,22 @@
         "handicap": "球半",
         "away_water": "0.660",
         "time": "12-07 19:16"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.940↑",
+        "handicap": "一球/球半升",
+        "away_water": "0.850↓",
+        "time": "12-19 14:10"
+      },
+      "init": {
+        "home_water": "0.800",
+        "handicap": "一球",
+        "away_water": "1.000",
+        "time": "12-12 23:08"
       }
     },
     {
@@ -879,10 +879,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.960↑",
+        "home_water": "0.970↑",
         "handicap": "一球/球半升",
-        "away_water": "0.920↓",
-        "time": "12-18 22:22"
+        "away_water": "0.910↓",
+        "time": "12-19 14:37"
       },
       "init": {
         "home_water": "0.840",
