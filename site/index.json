@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T01:00:17Z",
+  "last_updated_utc": "2026-12-20T01:10:17Z",
   "matches": [
     {
       "xml_id": "2043580",
@@ -74,6 +74,24 @@
       "away_team_id": "1056"
     },
     {
+      "xml_id": "2043585",
+      "matchnum": "7006",
+      "date": "2026-12-20",
+      "dayofweek": "星期天",
+      "league": "英格兰超级联赛",
+      "home": "桑德兰",
+      "away": "水晶宫",
+      "spf_win": "5.15",
+      "spf_draw": "3.85",
+      "spf_lost": "1.46",
+      "spf_updated": "2026-12-18 09:29:48",
+      "gameid": "1420551",
+      "kickoff_cst": "2026-12-20 22:00",
+      "matchnum_label": "周日006",
+      "home_team_id": "466",
+      "away_team_id": "516"
+    },
+    {
       "xml_id": "2043586",
       "matchnum": "7007",
       "date": "2026-12-20",
@@ -90,42 +108,6 @@
       "matchnum_label": "周日007",
       "home_team_id": "1142",
       "away_team_id": "565"
-    },
-    {
-      "xml_id": "2043587",
-      "matchnum": "7008",
-      "date": "2026-12-20",
-      "dayofweek": "星期天",
-      "league": "意大利甲级联赛",
-      "home": "威尼斯",
-      "away": "蒙扎",
-      "spf_win": "4.17",
-      "spf_draw": "3.70",
-      "spf_lost": "1.59",
-      "spf_updated": "2026-12-18 09:29:48",
-      "gameid": "1414311",
-      "kickoff_cst": "2026-12-20 22:00",
-      "matchnum_label": "周日008",
-      "home_team_id": "1249",
-      "away_team_id": "346"
-    },
-    {
-      "xml_id": "2043588",
-      "matchnum": "7009",
-      "date": "2026-12-20",
-      "dayofweek": "星期天",
-      "league": "意大利甲级联赛",
-      "home": "都灵",
-      "away": "卡利亚里",
-      "spf_win": "3.80",
-      "spf_draw": "3.45",
-      "spf_lost": "1.71",
-      "spf_updated": "2026-12-18 09:29:48",
-      "gameid": "1414333",
-      "kickoff_cst": "2026-12-20 22:00",
-      "matchnum_label": "周日009",
-      "home_team_id": "776",
-      "away_team_id": "917"
     },
     {
       "xml_id": "2043589",
@@ -234,24 +216,6 @@
       "matchnum_label": "周日015",
       "home_team_id": "1308",
       "away_team_id": "1125"
-    },
-    {
-      "xml_id": "2043595",
-      "matchnum": "1001",
-      "date": "2026-12-21",
-      "dayofweek": "星期一",
-      "league": "澳大利亚超级联赛",
-      "home": "麦克阿瑟FC",
-      "away": "中央海岸水手",
-      "spf_win": "2.81",
-      "spf_draw": "3.50",
-      "spf_lost": "2.01",
-      "spf_updated": "2026-12-19 09:26:10",
-      "gameid": "1450869",
-      "kickoff_cst": "2026-12-21 16:00",
-      "matchnum_label": "周一001",
-      "home_team_id": "13280",
-      "away_team_id": "3616"
     },
     {
       "xml_id": "2043599",
