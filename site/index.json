@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T05:50:17Z",
+  "last_updated_utc": "2026-12-20T06:00:18Z",
   "matches": [
     {
       "xml_id": "2043580",
@@ -117,15 +117,33 @@
       "league": "英格兰超级联赛",
       "home": "诺丁汉森林",
       "away": "埃弗顿",
-      "spf_win": "4.00",
-      "spf_draw": "3.62",
-      "spf_lost": "1.63",
-      "spf_updated": "2026-12-20 11:34:20",
+      "spf_win": "4.15",
+      "spf_draw": "3.65",
+      "spf_lost": "1.60",
+      "spf_updated": "2026-12-20 13:53:19",
       "gameid": "1420691",
       "kickoff_cst": "2026-12-20 22:00",
       "matchnum_label": "周日007",
       "home_team_id": "1142",
       "away_team_id": "565"
+    },
+    {
+      "xml_id": "2043587",
+      "matchnum": "7008",
+      "date": "2026-12-20",
+      "dayofweek": "星期天",
+      "league": "意大利甲级联赛",
+      "home": "威尼斯",
+      "away": "蒙扎",
+      "spf_win": "4.55",
+      "spf_draw": "3.95",
+      "spf_lost": "1.50",
+      "spf_updated": "2026-12-20 13:43:15",
+      "gameid": "1414311",
+      "kickoff_cst": "2026-12-20 22:00",
+      "matchnum_label": "周日008",
+      "home_team_id": "1249",
+      "away_team_id": "346"
     },
     {
       "xml_id": "2043588",
@@ -254,22 +272,40 @@
       "away_team_id": "1125"
     },
     {
-      "xml_id": "2043599",
-      "matchnum": "1005",
+      "xml_id": "2043595",
+      "matchnum": "1001",
+      "date": "2026-12-21",
+      "dayofweek": "星期一",
+      "league": "澳大利亚超级联赛",
+      "home": "麦克阿瑟FC",
+      "away": "中央海岸水手",
+      "spf_win": "2.81",
+      "spf_draw": "3.50",
+      "spf_lost": "2.01",
+      "spf_updated": "2026-12-19 09:26:10",
+      "gameid": "1450869",
+      "kickoff_cst": "2026-12-21 16:00",
+      "matchnum_label": "周一001",
+      "home_team_id": "13280",
+      "away_team_id": "3616"
+    },
+    {
+      "xml_id": "2043598",
+      "matchnum": "1004",
       "date": "2026-12-22",
       "dayofweek": "星期二",
-      "league": "葡萄牙超级联赛",
-      "home": "法马利康",
-      "away": "波尔图",
-      "spf_win": "2.80",
-      "spf_draw": "3.45",
-      "spf_lost": "2.03",
+      "league": "西班牙甲级联赛",
+      "home": "毕尔巴鄂竞技",
+      "away": "皇家贝蒂斯",
+      "spf_win": "3.65",
+      "spf_draw": "3.61",
+      "spf_lost": "1.70",
       "spf_updated": "2026-12-19 09:26:10",
-      "gameid": "1438254",
-      "kickoff_cst": "2026-12-22 04:45",
-      "matchnum_label": "周一005",
-      "home_team_id": "261",
-      "away_team_id": "694"
+      "gameid": "1428292",
+      "kickoff_cst": "2026-12-22 04:00",
+      "matchnum_label": "周一004",
+      "home_team_id": "690",
+      "away_team_id": "673"
     }
   ]
 }
