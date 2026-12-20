@@ -1,24 +1,6 @@
 {
-  "last_updated_utc": "2026-12-20T02:20:17Z",
+  "last_updated_utc": "2026-12-20T02:30:17Z",
   "matches": [
-    {
-      "xml_id": "2043580",
-      "matchnum": "7001",
-      "date": "2026-12-20",
-      "dayofweek": "星期天",
-      "league": "澳大利亚超级联赛",
-      "home": "阿德莱德联",
-      "away": "纽卡斯尔喷气机",
-      "spf_win": "4.08",
-      "spf_draw": "4.30",
-      "spf_lost": "1.51",
-      "spf_updated": "2026-12-18 09:29:48",
-      "gameid": "1450938",
-      "kickoff_cst": "2026-12-20 16:00",
-      "matchnum_label": "周日001",
-      "home_team_id": "3986",
-      "away_team_id": "3617"
-    },
     {
       "xml_id": "2043581",
       "matchnum": "7002",
@@ -74,24 +56,6 @@
       "away_team_id": "1056"
     },
     {
-      "xml_id": "2043584",
-      "matchnum": "7005",
-      "date": "2026-12-20",
-      "dayofweek": "星期天",
-      "league": "法国杯",
-      "home": "里昂",
-      "away": "南锡",
-      "spf_win": "1.85",
-      "spf_draw": "3.60",
-      "spf_lost": "3.12",
-      "spf_updated": "2026-12-18 09:29:48",
-      "gameid": "2303355",
-      "kickoff_cst": "2026-12-20 21:45",
-      "matchnum_label": "周日005",
-      "home_team_id": "997",
-      "away_team_id": "1130"
-    },
-    {
       "xml_id": "2043585",
       "matchnum": "7006",
       "date": "2026-12-20",
@@ -108,6 +72,24 @@
       "matchnum_label": "周日006",
       "home_team_id": "466",
       "away_team_id": "516"
+    },
+    {
+      "xml_id": "2043586",
+      "matchnum": "7007",
+      "date": "2026-12-20",
+      "dayofweek": "星期天",
+      "league": "英格兰超级联赛",
+      "home": "诺丁汉森林",
+      "away": "埃弗顿",
+      "spf_win": "3.78",
+      "spf_draw": "3.49",
+      "spf_lost": "1.70",
+      "spf_updated": "2026-12-19 09:26:10",
+      "gameid": "1420691",
+      "kickoff_cst": "2026-12-20 22:00",
+      "matchnum_label": "周日007",
+      "home_team_id": "1142",
+      "away_team_id": "565"
     },
     {
       "xml_id": "2043587",
@@ -144,24 +126,6 @@
       "matchnum_label": "周日009",
       "home_team_id": "776",
       "away_team_id": "917"
-    },
-    {
-      "xml_id": "2043589",
-      "matchnum": "7010",
-      "date": "2026-12-20",
-      "dayofweek": "星期天",
-      "league": "德国甲级联赛",
-      "home": "弗赖堡",
-      "away": "斯图加特",
-      "spf_win": "3.25",
-      "spf_draw": "3.75",
-      "spf_lost": "1.77",
-      "spf_updated": "2026-12-19 09:26:10",
-      "gameid": "1428543",
-      "kickoff_cst": "2026-12-20 22:30",
-      "matchnum_label": "周日010",
-      "home_team_id": "804",
-      "away_team_id": "1195"
     },
     {
       "xml_id": "2043590",
@@ -252,6 +216,24 @@
       "matchnum_label": "周日015",
       "home_team_id": "1308",
       "away_team_id": "1125"
+    },
+    {
+      "xml_id": "2043596",
+      "matchnum": "1002",
+      "date": "2026-12-22",
+      "dayofweek": "星期二",
+      "league": "葡萄牙超级联赛",
+      "home": "里奥阿维",
+      "away": "本菲卡",
+      "spf_win": "2.80",
+      "spf_draw": "4.24",
+      "spf_lost": "1.83",
+      "spf_updated": "2026-12-19 09:26:10",
+      "gameid": "1438258",
+      "kickoff_cst": "2026-12-22 02:45",
+      "matchnum_label": "周一002",
+      "home_team_id": "1002",
+      "away_team_id": "678"
     },
     {
       "xml_id": "2043598",
