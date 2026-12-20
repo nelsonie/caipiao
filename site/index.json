@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T12:40:20Z",
+  "last_updated_utc": "2026-12-20T12:50:20Z",
   "matches": [
     {
       "xml_id": "2043580",
@@ -171,10 +171,10 @@
       "league": "德国甲级联赛",
       "home": "弗赖堡",
       "away": "斯图加特",
-      "spf_win": "3.15",
-      "spf_draw": "3.60",
-      "spf_lost": "1.84",
-      "spf_updated": "2026-12-20 15:03:45",
+      "spf_win": "3.11",
+      "spf_draw": "3.50",
+      "spf_lost": "1.88",
+      "spf_updated": "2026-12-20 20:44:43",
       "gameid": "1428543",
       "kickoff_cst": "2026-12-20 22:30",
       "matchnum_label": "周日010",
@@ -306,24 +306,6 @@
       "matchnum_label": "周一002",
       "home_team_id": "1002",
       "away_team_id": "678"
-    },
-    {
-      "xml_id": "2043597",
-      "matchnum": "1003",
-      "date": "2026-12-22",
-      "dayofweek": "星期二",
-      "league": "英格兰超级联赛",
-      "home": "切尔西",
-      "away": "阿斯顿维拉",
-      "spf_win": "3.35",
-      "spf_draw": "3.85",
-      "spf_lost": "1.72",
-      "spf_updated": "2026-12-19 09:26:10",
-      "gameid": "1420539",
-      "kickoff_cst": "2026-12-22 04:00",
-      "matchnum_label": "周一003",
-      "home_team_id": "1173",
-      "away_team_id": "555"
     },
     {
       "xml_id": "2043598",
