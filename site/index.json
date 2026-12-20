@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T11:10:18Z",
+  "last_updated_utc": "2026-12-20T11:20:19Z",
   "matches": [
     {
       "xml_id": "2043580",
@@ -208,9 +208,9 @@
       "home": "阿森纳",
       "away": "曼彻斯特联",
       "spf_win": "1.86",
-      "spf_draw": "3.65",
-      "spf_lost": "3.05",
-      "spf_updated": "2026-12-20 13:44:33",
+      "spf_draw": "3.52",
+      "spf_lost": "3.15",
+      "spf_updated": "2026-12-20 19:09:00",
       "gameid": "1420523",
       "kickoff_cst": "2026-12-21 00:30",
       "matchnum_label": "周日012",
@@ -270,6 +270,24 @@
       "matchnum_label": "周日015",
       "home_team_id": "1308",
       "away_team_id": "1125"
+    },
+    {
+      "xml_id": "2043595",
+      "matchnum": "1001",
+      "date": "2026-12-21",
+      "dayofweek": "星期一",
+      "league": "澳大利亚超级联赛",
+      "home": "麦克阿瑟FC",
+      "away": "中央海岸水手",
+      "spf_win": "2.81",
+      "spf_draw": "3.50",
+      "spf_lost": "2.01",
+      "spf_updated": "2026-12-19 09:26:10",
+      "gameid": "1450869",
+      "kickoff_cst": "2026-12-21 16:00",
+      "matchnum_label": "周一001",
+      "home_team_id": "13280",
+      "away_team_id": "3616"
     },
     {
       "xml_id": "2043596",
