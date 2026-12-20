@@ -24,7 +24,7 @@
       "lost": "3.05",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-20T03:30:06Z"
+    "fetched_at_utc": "2026-12-20T03:40:07Z"
   },
   "shuju": {
     "title": "佛罗伦萨VS博洛尼亚(2026/2027意甲)-数据分析-500彩票网",
@@ -748,22 +748,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.910↑",
-        "handicap": "平手/半球升",
-        "away_water": "1.030↓",
-        "time": "12-20 07:48"
-      },
-      "init": {
-        "home_water": "0.720",
-        "handicap": "平手",
-        "away_water": "1.300",
-        "time": "12-07 05:39"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -777,6 +761,22 @@
         "handicap": "平手/半球",
         "away_water": "0.840",
         "time": "12-12 20:03"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.910↑",
+        "handicap": "平手/半球升",
+        "away_water": "1.030↓",
+        "time": "12-20 07:48"
+      },
+      "init": {
+        "home_water": "0.720",
+        "handicap": "平手",
+        "away_water": "1.300",
+        "time": "12-07 05:39"
       }
     },
     {
@@ -833,8 +833,8 @@
       "live": {
         "home_water": "0.880",
         "handicap": "平手/半球",
-        "away_water": "0.880",
-        "time": "12-17 19:31"
+        "away_water": "0.920↑",
+        "time": "12-20 11:36"
       },
       "init": {
         "home_water": "0.880",
@@ -879,10 +879,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.890↓",
+        "home_water": "0.900↓",
         "handicap": "平手/半球",
-        "away_water": "1.010↑",
-        "time": "12-20 11:26"
+        "away_water": "1.020↑",
+        "time": "12-20 11:34"
       },
       "init": {
         "home_water": "1.040",
