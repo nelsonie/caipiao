@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-21T20:40:05Z'
-total_matches: 1
-leagues_covered:
-- 葡萄牙超级联赛
+last_updated_utc: '2026-12-21T20:50:05Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 葡萄牙超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 1005 | 2026-12-22 星期二 | 法马利康 vs 波尔图 | 3.25/2.85/2.08 | [1438254](matches/1438254.md) |
