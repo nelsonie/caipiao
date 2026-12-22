@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-22T20:40:05Z'
-total_matches: 1
-leagues_covered:
-- 葡萄牙超级联赛
+last_updated_utc: '2026-12-22T20:50:05Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 葡萄牙超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 2003 | 2026-12-23 星期三 | 里斯本竞技 vs 埃斯托里尔 | 2.13/3.50/2.60 | [1438262](matches/1438262.md) |
