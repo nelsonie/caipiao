@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-22T04:30:09Z",
+  "last_updated_utc": "2026-12-22T04:40:06Z",
   "matches": [
     {
       "xml_id": "2043645",
@@ -27,15 +27,33 @@
       "league": "意大利超级杯",
       "home": "国际米兰",
       "away": "拉齐奥",
-      "spf_win": "2.92",
+      "spf_win": "3.02",
       "spf_draw": "3.55",
-      "spf_lost": "1.94",
-      "spf_updated": "2026-12-22 11:49:42",
+      "spf_lost": "1.90",
+      "spf_updated": "2026-12-22 12:32:33",
       "gameid": "1499530",
       "kickoff_cst": "2026-12-23 04:00",
       "matchnum_label": "周二002",
       "home_team_id": "846",
       "away_team_id": "964"
+    },
+    {
+      "xml_id": "2043647",
+      "matchnum": "2003",
+      "date": "2026-12-23",
+      "dayofweek": "星期三",
+      "league": "葡萄牙超级联赛",
+      "home": "里斯本竞技",
+      "away": "埃斯托里尔",
+      "spf_win": "2.18",
+      "spf_draw": "3.80",
+      "spf_lost": "2.40",
+      "spf_updated": "2026-12-22 12:18:50",
+      "gameid": "1438262",
+      "kickoff_cst": "2026-12-23 04:45",
+      "matchnum_label": "周二003",
+      "home_team_id": "1000",
+      "away_team_id": "1616"
     }
   ]
 }
