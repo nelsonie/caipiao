@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-23T04:50:05Z'
+last_updated_utc: '2026-12-23T05:00:04Z'
 total_matches: 0
 leagues_covered: []
 ---
