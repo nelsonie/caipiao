@@ -24,7 +24,7 @@
       "lost": "1.65",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-24T06:30:06Z"
+    "fetched_at_utc": "2026-12-24T06:40:07Z"
   },
   "shuju": {
     "title": "纽卡斯尔联VS曼彻斯特城(2026/2027英超)-数据分析-500彩票网",
@@ -526,22 +526,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.970↑",
-        "handicap": "受半球升",
-        "away_water": "0.830↓",
-        "time": "12-24 06:24"
-      },
-      "init": {
-        "home_water": "0.850",
-        "handicap": "受半球/一球",
-        "away_water": "0.940",
-        "time": "12-13 04:34"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -555,6 +539,22 @@
         "handicap": "受球半",
         "away_water": "1.860",
         "time": "12-13 01:30"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.960↑",
+        "handicap": "受半球升",
+        "away_water": "0.840↓",
+        "time": "12-24 14:28"
+      },
+      "init": {
+        "home_water": "0.850",
+        "handicap": "受半球/一球",
+        "away_water": "0.940",
+        "time": "12-13 04:34"
       }
     },
     {
@@ -625,10 +625,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "1.020↑",
+        "home_water": "1.010↑",
         "handicap": "受半球升",
-        "away_water": "0.860↓",
-        "time": "12-24 06:26"
+        "away_water": "0.870↓",
+        "time": "12-24 14:31"
       },
       "init": {
         "home_water": "0.820",
