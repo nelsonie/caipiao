@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-24T06:50:11Z",
+  "last_updated_utc": "2026-12-24T07:00:09Z",
   "matches": [
     {
       "xml_id": "2043682",
@@ -72,6 +72,24 @@
       "matchnum_label": "周六007",
       "home_team_id": "1314",
       "away_team_id": "1361"
+    },
+    {
+      "xml_id": "2043696",
+      "matchnum": "6016",
+      "date": "2026-12-27",
+      "dayofweek": "星期天",
+      "league": "英格兰超级联赛",
+      "home": "赫尔城",
+      "away": "利物浦",
+      "spf_win": "2.64",
+      "spf_draw": "3.65",
+      "spf_lost": "2.06",
+      "spf_updated": "2026-12-24 09:30:15",
+      "gameid": "1420576",
+      "kickoff_cst": "2026-12-27 01:30",
+      "matchnum_label": "周六016",
+      "home_team_id": "872",
+      "away_team_id": "1011"
     },
     {
       "xml_id": "2043697",
