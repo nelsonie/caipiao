@@ -24,7 +24,7 @@
       "lost": "2.92",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-24T07:50:06Z"
+    "fetched_at_utc": "2026-12-24T08:00:06Z"
   },
   "shuju": {
     "title": "托特纳姆热刺VS伯恩茅斯(2026/2027英超)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.980↑",
         "handicap": "平手/半球",
-        "away_water": "0.900↓",
-        "time": "12-24 15:30"
+        "away_water": "0.880↓",
+        "time": "12-24 15:52"
       },
       "init": {
         "home_water": "0.900",
@@ -715,32 +715,16 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "0.960↑",
+        "home_water": "0.970↑",
         "handicap": "平手/半球",
         "away_water": "0.900↓",
-        "time": "12-24 06:22"
+        "time": "12-24 15:57"
       },
       "init": {
         "home_water": "0.850",
         "handicap": "平手/半球",
         "away_water": "0.990",
         "time": "12-15 13:55"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.910↑",
-        "handicap": "平手/半球",
-        "away_water": "0.880↓",
-        "time": "12-24 15:45"
-      },
-      "init": {
-        "home_water": "0.900",
-        "handicap": "平手/半球",
-        "away_water": "0.890",
-        "time": "12-13 02:27"
       }
     },
     {
@@ -760,13 +744,29 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.910↑",
+        "handicap": "平手/半球",
+        "away_water": "0.880↓",
+        "time": "12-24 15:45"
+      },
+      "init": {
+        "home_water": "0.900",
+        "handicap": "平手/半球",
+        "away_water": "0.890",
+        "time": "12-13 02:27"
+      }
+    },
+    {
       "cid": "1055",
       "company": "P*********",
       "live": {
-        "home_water": "0.970↑",
+        "home_water": "0.990↑",
         "handicap": "平手/半球",
-        "away_water": "0.930↓",
-        "time": "12-24 04:05"
+        "away_water": "0.920↓",
+        "time": "12-24 15:56"
       },
       "init": {
         "home_water": "0.850",
