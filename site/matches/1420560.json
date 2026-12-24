@@ -24,7 +24,7 @@
       "lost": "3.00",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-24T11:50:06Z"
+    "fetched_at_utc": "2026-12-24T12:00:06Z"
   },
   "shuju": {
     "title": "阿斯顿维拉VS利兹联(2026/2027英超)-数据分析-500彩票网",
@@ -728,6 +728,22 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.860↑",
+        "handicap": "平手/半球升",
+        "away_water": "0.930↓",
+        "time": "12-24 19:50"
+      },
+      "init": {
+        "home_water": "0.800",
+        "handicap": "平手",
+        "away_water": "1.000",
+        "time": "12-13 02:27"
+      }
+    },
+    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -741,22 +757,6 @@
         "handicap": "平手",
         "away_water": "1.120",
         "time": "12-13 01:29"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.870↑",
-        "handicap": "平手/半球升",
-        "away_water": "0.930↓",
-        "time": "12-24 19:15"
-      },
-      "init": {
-        "home_water": "0.800",
-        "handicap": "平手",
-        "away_water": "1.000",
-        "time": "12-13 02:27"
       }
     },
     {
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.870↓",
+        "home_water": "0.830↓",
         "handicap": "平手/半球",
-        "away_water": "1.010↑",
-        "time": "12-24 19:46"
+        "away_water": "1.050↑",
+        "time": "12-24 19:57"
       },
       "init": {
         "home_water": "1.000",
