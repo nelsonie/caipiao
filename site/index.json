@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T02:40:08Z",
+  "last_updated_utc": "2026-12-25T02:50:11Z",
   "matches": [
     {
       "xml_id": "2043682",
@@ -90,24 +90,6 @@
       "matchnum_label": "周六016",
       "home_team_id": "872",
       "away_team_id": "1011"
-    },
-    {
-      "xml_id": "2043697",
-      "matchnum": "6017",
-      "date": "2026-12-27",
-      "dayofweek": "星期天",
-      "league": "英格兰超级联赛",
-      "home": "纽卡斯尔联",
-      "away": "曼彻斯特城",
-      "spf_win": "1.96",
-      "spf_draw": "3.60",
-      "spf_lost": "2.85",
-      "spf_updated": "2026-12-24 20:06:51",
-      "gameid": "1420586",
-      "kickoff_cst": "2026-12-27 04:00",
-      "matchnum_label": "周六017",
-      "home_team_id": "1137",
-      "away_team_id": "1072"
     }
   ]
 }
