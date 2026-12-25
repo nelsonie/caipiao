@@ -24,7 +24,7 @@
       "lost": "4.15",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-25T13:10:07Z"
+    "fetched_at_utc": "2026-12-25T13:20:07Z"
   },
   "shuju": {
     "title": "西悉尼漫步者VS纽卡斯尔喷气机(2026/2027澳超)-数据分析-500彩票网",
@@ -647,10 +647,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "1.000↑",
+        "home_water": "1.030↑",
         "handicap": "一球升",
-        "away_water": "0.800↓",
-        "time": "12-24 08:59"
+        "away_water": "0.780↓",
+        "time": "12-25 21:11"
       },
       "init": {
         "home_water": "0.830",
@@ -708,22 +708,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.800↑",
-        "handicap": "半球/一球升",
-        "away_water": "0.980↓",
-        "time": "12-21 16:24"
-      },
-      "init": {
-        "home_water": "0.450",
-        "handicap": "平手",
-        "away_water": "1.880",
-        "time": "12-13 18:36"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -737,6 +721,22 @@
         "handicap": "半球",
         "away_water": "0.990",
         "time": "12-13 19:30"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.800↑",
+        "handicap": "半球/一球升",
+        "away_water": "0.980↓",
+        "time": "12-21 16:24"
+      },
+      "init": {
+        "home_water": "0.450",
+        "handicap": "平手",
+        "away_water": "1.880",
+        "time": "12-13 18:36"
       }
     },
     {
