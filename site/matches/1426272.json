@@ -24,7 +24,7 @@
       "lost": "2.60",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T04:30:08Z"
+    "fetched_at_utc": "2026-12-26T04:40:08Z"
   },
   "shuju": {
     "title": "普雷斯顿VS德比郡(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.800↓",
-        "handicap": "平手",
-        "away_water": "0.930↑",
-        "time": "12-25 22:42"
-      },
-      "init": {
-        "home_water": "0.930",
-        "handicap": "平手",
-        "away_water": "0.820",
-        "time": "12-19 23:52"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手/半球",
         "away_water": "0.710",
         "time": "12-21 16:15"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.800↓",
+        "handicap": "平手",
+        "away_water": "0.930↑",
+        "time": "12-25 22:42"
+      },
+      "init": {
+        "home_water": "0.930",
+        "handicap": "平手",
+        "away_water": "0.820",
+        "time": "12-19 23:52"
       }
     },
     {
@@ -827,10 +827,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.860↓",
+        "home_water": "0.880↓",
         "handicap": "平手",
-        "away_water": "0.950↑",
-        "time": "12-26 12:27"
+        "away_water": "0.920↑",
+        "time": "12-26 12:37"
       },
       "init": {
         "home_water": "0.940",
@@ -846,7 +846,7 @@
         "home_water": "0.930↑",
         "handicap": "平手",
         "away_water": "0.970↓",
-        "time": "12-26 12:12"
+        "time": "12-26 12:36"
       },
       "init": {
         "home_water": "0.870",
