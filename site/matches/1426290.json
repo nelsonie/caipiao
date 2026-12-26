@@ -24,7 +24,7 @@
       "lost": "3.50",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T03:30:07Z"
+    "fetched_at_utc": "2026-12-26T03:40:08Z"
   },
   "shuju": {
     "title": "斯托克城VS雷克斯汉姆(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.860↓",
-        "handicap": "平手/半球",
-        "away_water": "0.930↑",
-        "time": "12-26 11:22"
-      },
-      "init": {
-        "home_water": "0.880",
-        "handicap": "平手/半球",
-        "away_water": "0.910",
-        "time": "12-21 16:15"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "1.250",
         "time": "12-19 23:52"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.860↓",
+        "handicap": "平手/半球",
+        "away_water": "0.930↑",
+        "time": "12-26 11:22"
+      },
+      "init": {
+        "home_water": "0.880",
+        "handicap": "平手/半球",
+        "away_water": "0.910",
+        "time": "12-21 16:15"
       }
     },
     {
@@ -811,10 +811,10 @@
       "cid": "122",
       "company": "香***",
       "live": {
-        "home_water": "0.860",
+        "home_water": "0.870↑",
         "handicap": "平手/半球",
-        "away_water": "0.900",
-        "time": "12-24 12:13"
+        "away_water": "0.910↑",
+        "time": "12-26 11:30"
       },
       "init": {
         "home_water": "0.860",
