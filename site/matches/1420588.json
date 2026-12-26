@@ -24,7 +24,7 @@
       "lost": "2.92",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T05:00:11Z"
+    "fetched_at_utc": "2026-12-26T05:10:08Z"
   },
   "shuju": {
     "title": "托特纳姆热刺VS伯恩茅斯(2026/2027英超)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.910↑",
-        "handicap": "平手/半球",
-        "away_water": "0.880↓",
-        "time": "12-26 12:04"
-      },
-      "init": {
-        "home_water": "0.900",
-        "handicap": "平手/半球",
-        "away_water": "0.890",
-        "time": "12-13 02:27"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "1.390",
         "time": "12-13 01:29"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.910↑",
+        "handicap": "平手/半球",
+        "away_water": "0.880↓",
+        "time": "12-26 12:04"
+      },
+      "init": {
+        "home_water": "0.900",
+        "handicap": "平手/半球",
+        "away_water": "0.890",
+        "time": "12-13 02:27"
       }
     },
     {
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "0.970↑",
         "handicap": "平手/半球",
-        "away_water": "0.940↓",
-        "time": "12-26 12:54"
+        "away_water": "0.950↓",
+        "time": "12-26 13:09"
       },
       "init": {
         "home_water": "0.910",
@@ -827,10 +827,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "0.970↑",
         "handicap": "平手/半球",
-        "away_water": "0.940↓",
-        "time": "12-26 12:57"
+        "away_water": "0.950↓",
+        "time": "12-26 13:08"
       },
       "init": {
         "home_water": "0.910",
@@ -843,10 +843,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.930↑",
+        "home_water": "0.920↑",
         "handicap": "平手/半球",
-        "away_water": "0.880",
-        "time": "12-26 12:53"
+        "away_water": "0.890↑",
+        "time": "12-26 13:04"
       },
       "init": {
         "home_water": "0.880",
