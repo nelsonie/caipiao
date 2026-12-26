@@ -24,7 +24,7 @@
       "lost": "1.34",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T00:10:09Z"
+    "fetched_at_utc": "2026-12-26T00:20:09Z"
   },
   "shuju": {
     "title": "赫尔城VS利物浦(2026/2027英超)-数据分析-500彩票网",
@@ -635,10 +635,10 @@
       "cid": "5",
       "company": "*门",
       "live": {
-        "home_water": "0.810↓",
+        "home_water": "0.830↓",
         "handicap": "受一球/球半降",
-        "away_water": "1.030↑",
-        "time": "12-26 05:08"
+        "away_water": "1.010↑",
+        "time": "12-26 08:10"
       },
       "init": {
         "home_water": "0.950",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.800↓",
-        "handicap": "受一球/球半降",
-        "away_water": "1.000↑",
-        "time": "12-26 06:29"
-      },
-      "init": {
-        "home_water": "0.950",
-        "handicap": "受一球",
-        "away_water": "0.840",
-        "time": "12-13 03:11"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "受球半",
         "away_water": "1.480",
         "time": "12-13 01:30"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.800↓",
+        "handicap": "受一球/球半降",
+        "away_water": "1.000↑",
+        "time": "12-26 06:29"
+      },
+      "init": {
+        "home_water": "0.950",
+        "handicap": "受一球",
+        "away_water": "0.840",
+        "time": "12-13 03:11"
       }
     },
     {
