@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-26T05:40:22Z",
+  "last_updated_utc": "2026-12-26T05:50:23Z",
   "matches": [
     {
       "xml_id": "2043681",
@@ -342,42 +342,6 @@
       "matchnum_label": "周日005",
       "home_team_id": "1075",
       "away_team_id": "1142"
-    },
-    {
-      "xml_id": "2043703",
-      "matchnum": "7006",
-      "date": "2026-12-28",
-      "dayofweek": "星期一",
-      "league": "英格兰超级联赛",
-      "home": "水晶宫",
-      "away": "阿森纳",
-      "spf_win": "2.85",
-      "spf_draw": "3.60",
-      "spf_lost": "1.96",
-      "spf_updated": "2026-12-25 09:24:10",
-      "gameid": "1420567",
-      "kickoff_cst": "2026-12-28 03:00",
-      "matchnum_label": "周日006",
-      "home_team_id": "516",
-      "away_team_id": "554"
-    },
-    {
-      "xml_id": "2043706",
-      "matchnum": "1003",
-      "date": "2026-12-29",
-      "dayofweek": "星期二",
-      "league": "葡萄牙超级联赛",
-      "home": "吉维森特",
-      "away": "阿罗卡",
-      "spf_win": "4.00",
-      "spf_draw": "3.40",
-      "spf_lost": "1.68",
-      "spf_updated": "2026-12-26 09:35:03",
-      "gameid": "1438271",
-      "kickoff_cst": "2026-12-29 02:45",
-      "matchnum_label": "周一003",
-      "home_team_id": "1263",
-      "away_team_id": "5551"
     },
     {
       "xml_id": "2043707",

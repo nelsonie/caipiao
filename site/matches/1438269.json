@@ -24,7 +24,7 @@
       "lost": "29.00",
       "company": "威***"
     },
-    "fetched_at_utc": "2026-12-26T05:40:21Z"
+    "fetched_at_utc": "2026-12-26T05:50:23Z"
   },
   "shuju": {
     "title": "波尔图VS葡萄牙国民(2026/2027葡超)-数据分析-500彩票网",
@@ -465,10 +465,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.850↓",
+        "home_water": "0.880↓",
         "handicap": "两球半",
-        "away_water": "1.000↑",
-        "time": "12-26 09:50"
+        "away_water": "0.980↑",
+        "time": "12-26 13:40"
       },
       "init": {
         "home_water": "1.030",
@@ -510,22 +510,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.910↓",
-        "handicap": "两球半",
-        "away_water": "0.970↑",
-        "time": "12-24 16:33"
-      },
-      "init": {
-        "home_water": "1.050",
-        "handicap": "两球半",
-        "away_water": "0.850",
-        "time": "12-21 20:02"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -539,6 +523,22 @@
         "handicap": "两球半",
         "away_water": "0.860",
         "time": "12-21 20:37"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.910↓",
+        "handicap": "两球半",
+        "away_water": "0.970↑",
+        "time": "12-24 16:33"
+      },
+      "init": {
+        "home_water": "1.050",
+        "handicap": "两球半",
+        "away_water": "0.850",
+        "time": "12-21 20:02"
       }
     },
     {
