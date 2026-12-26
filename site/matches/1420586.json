@@ -24,7 +24,7 @@
       "lost": "1.65",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T07:10:12Z"
+    "fetched_at_utc": "2026-12-26T07:20:14Z"
   },
   "shuju": {
     "title": "纽卡斯尔联VS曼彻斯特城(2026/2027英超)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.880↑",
-        "handicap": "受半球升",
-        "away_water": "0.910↓",
-        "time": "12-26 14:45"
-      },
-      "init": {
-        "home_water": "0.850",
-        "handicap": "受半球/一球",
-        "away_water": "0.940",
-        "time": "12-13 04:34"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "受球半",
         "away_water": "1.860",
         "time": "12-13 01:30"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.880↑",
+        "handicap": "受半球升",
+        "away_water": "0.920↓",
+        "time": "12-26 15:18"
+      },
+      "init": {
+        "home_water": "0.850",
+        "handicap": "受半球/一球",
+        "away_water": "0.940",
+        "time": "12-13 04:34"
       }
     },
     {
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.940↑",
         "handicap": "受半球升",
-        "away_water": "0.980↓",
-        "time": "12-26 15:08"
+        "away_water": "0.990↓",
+        "time": "12-26 15:16"
       },
       "init": {
         "home_water": "0.820",
@@ -827,10 +827,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.940↑",
         "handicap": "受半球升",
-        "away_water": "0.980↓",
-        "time": "12-26 15:04"
+        "away_water": "0.990↓",
+        "time": "12-26 15:17"
       },
       "init": {
         "home_water": "0.820",
@@ -845,8 +845,8 @@
       "live": {
         "home_water": "0.890↑",
         "handicap": "受半球升",
-        "away_water": "0.910",
-        "time": "12-26 15:04"
+        "away_water": "0.920↑",
+        "time": "12-26 15:16"
       },
       "init": {
         "home_water": "0.860",
@@ -859,10 +859,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.940↑",
+        "home_water": "0.930↑",
         "handicap": "受半球升",
-        "away_water": "0.960↓",
-        "time": "12-26 14:44"
+        "away_water": "0.970↓",
+        "time": "12-26 15:16"
       },
       "init": {
         "home_water": "0.900",
