@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-26T04:10:22Z",
+  "last_updated_utc": "2026-12-26T04:20:21Z",
   "matches": [
     {
       "xml_id": "2043681",
@@ -146,22 +146,22 @@
       "away_team_id": "760"
     },
     {
-      "xml_id": "2043689",
-      "matchnum": "6009",
+      "xml_id": "2043690",
+      "matchnum": "6010",
       "date": "2026-12-26",
       "dayofweek": "星期六",
       "league": "英格兰冠军联赛",
-      "home": "斯托克城",
-      "away": "雷克斯汉姆",
-      "spf_win": "4.35",
-      "spf_draw": "3.42",
-      "spf_lost": "1.62",
+      "home": "西汉姆联",
+      "away": "诺维奇",
+      "spf_win": "2.82",
+      "spf_draw": "3.57",
+      "spf_lost": "1.98",
       "spf_updated": "2026-12-26 09:35:03",
-      "gameid": "1426290",
+      "gameid": "1426283",
       "kickoff_cst": "2026-12-26 23:00",
-      "matchnum_label": "周六009",
-      "home_team_id": "1197",
-      "away_team_id": "1332"
+      "matchnum_label": "周六010",
+      "home_team_id": "1286",
+      "away_team_id": "1144"
     },
     {
       "xml_id": "2043691",
@@ -290,24 +290,6 @@
       "away_team_id": "1072"
     },
     {
-      "xml_id": "2043700",
-      "matchnum": "7003",
-      "date": "2026-12-27",
-      "dayofweek": "星期天",
-      "league": "英格兰超级联赛",
-      "home": "考文垂",
-      "away": "切尔西",
-      "spf_win": "2.20",
-      "spf_draw": "3.55",
-      "spf_lost": "2.48",
-      "spf_updated": "2026-12-25 09:24:10",
-      "gameid": "1420563",
-      "kickoff_cst": "2026-12-27 22:00",
-      "matchnum_label": "周日003",
-      "home_team_id": "930",
-      "away_team_id": "1173"
-    },
-    {
       "xml_id": "2043703",
       "matchnum": "7006",
       "date": "2026-12-28",
@@ -324,6 +306,24 @@
       "matchnum_label": "周日006",
       "home_team_id": "516",
       "away_team_id": "554"
+    },
+    {
+      "xml_id": "2043704",
+      "matchnum": "1001",
+      "date": "2026-12-28",
+      "dayofweek": "星期一",
+      "league": "澳大利亚超级联赛",
+      "home": "悉尼FC",
+      "away": "麦克阿瑟FC",
+      "spf_win": "3.06",
+      "spf_draw": "3.40",
+      "spf_lost": "1.93",
+      "spf_updated": "2026-12-26 09:35:03",
+      "gameid": "1450921",
+      "kickoff_cst": "2026-12-28 16:00",
+      "matchnum_label": "周一001",
+      "home_team_id": "3302",
+      "away_team_id": "13280"
     }
   ]
 }
