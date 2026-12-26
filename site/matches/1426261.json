@@ -9,8 +9,8 @@
     "kickoff_cst": "2026-12-26 23:00",
     "spf": {
       "win": "1.86",
-      "draw": "3.62",
-      "lost": "3.08"
+      "draw": "3.50",
+      "lost": "3.16"
     },
     "asia_main": {
       "handicap": "受半球",
@@ -24,7 +24,7 @@
       "lost": "1.70",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T08:10:13Z"
+    "fetched_at_utc": "2026-12-26T08:20:12Z"
   },
   "shuju": {
     "title": "查尔顿VS南安普敦(2026/2027英冠)-数据分析-500彩票网",
@@ -699,10 +699,10 @@
       "cid": "280",
       "company": "*冠",
       "live": {
-        "home_water": "0.970↑",
+        "home_water": "0.960↑",
         "handicap": "受半球",
-        "away_water": "0.910↓",
-        "time": "12-26 13:30"
+        "away_water": "0.920↓",
+        "time": "12-26 16:17"
       },
       "init": {
         "home_water": "0.890",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.640↑",
-        "handicap": "受半球/一球",
-        "away_water": "1.020↓",
-        "time": "12-26 05:20"
-      },
-      "init": {
-        "home_water": "0.580",
-        "handicap": "受半球/一球",
-        "away_water": "1.230",
-        "time": "12-19 23:52"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "受半球",
         "away_water": "0.880",
         "time": "12-21 16:15"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.640↑",
+        "handicap": "受半球/一球",
+        "away_water": "1.020↓",
+        "time": "12-26 05:20"
+      },
+      "init": {
+        "home_water": "0.580",
+        "handicap": "受半球/一球",
+        "away_water": "1.230",
+        "time": "12-19 23:52"
       }
     },
     {
