@@ -1,6 +1,24 @@
 {
-  "last_updated_utc": "2026-12-26T12:40:18Z",
+  "last_updated_utc": "2026-12-26T12:50:22Z",
   "matches": [
+    {
+      "xml_id": "2043681",
+      "matchnum": "6001",
+      "date": "2026-12-26",
+      "dayofweek": "星期六",
+      "league": "澳大利亚超级联赛",
+      "home": "西悉尼漫步者",
+      "away": "纽卡斯尔喷气机",
+      "spf_win": "2.66",
+      "spf_draw": "3.80",
+      "spf_lost": "2.00",
+      "spf_updated": "2026-12-26 16:32:33",
+      "gameid": "1450901",
+      "kickoff_cst": "2026-12-26 16:40",
+      "matchnum_label": "周六001",
+      "home_team_id": "7014",
+      "away_team_id": "3617"
+    },
     {
       "xml_id": "2043682",
       "matchnum": "6002",
@@ -344,22 +362,22 @@
       "away_team_id": "1173"
     },
     {
-      "xml_id": "2043702",
-      "matchnum": "7005",
-      "date": "2026-12-28",
-      "dayofweek": "星期一",
-      "league": "英格兰超级联赛",
-      "home": "曼彻斯特联",
-      "away": "诺丁汉森林",
-      "spf_win": "3.75",
-      "spf_draw": "3.70",
-      "spf_lost": "1.66",
-      "spf_updated": "2026-12-25 20:17:09",
-      "gameid": "1420583",
-      "kickoff_cst": "2026-12-28 00:30",
-      "matchnum_label": "周日005",
-      "home_team_id": "1075",
-      "away_team_id": "1142"
+      "xml_id": "2043705",
+      "matchnum": "1002",
+      "date": "2026-12-29",
+      "dayofweek": "星期二",
+      "league": "葡萄牙超级联赛",
+      "home": "马里迪莫",
+      "away": "布拉加",
+      "spf_win": "2.22",
+      "spf_draw": "3.30",
+      "spf_lost": "2.60",
+      "spf_updated": "2026-12-26 09:35:03",
+      "gameid": "1438273",
+      "kickoff_cst": "2026-12-29 02:00",
+      "matchnum_label": "周一002",
+      "home_team_id": "1050",
+      "away_team_id": "719"
     },
     {
       "xml_id": "2043706",
@@ -378,24 +396,6 @@
       "matchnum_label": "周一003",
       "home_team_id": "1263",
       "away_team_id": "5551"
-    },
-    {
-      "xml_id": "2043707",
-      "matchnum": "1004",
-      "date": "2026-12-29",
-      "dayofweek": "星期二",
-      "league": "葡萄牙超级联赛",
-      "home": "波尔图",
-      "away": "葡萄牙国民",
-      "spf_win": "1.82",
-      "spf_draw": "4.15",
-      "spf_lost": "2.87",
-      "spf_updated": "2026-12-26 09:35:03",
-      "gameid": "1438269",
-      "kickoff_cst": "2026-12-29 04:45",
-      "matchnum_label": "周一004",
-      "home_team_id": "694",
-      "away_team_id": "1099"
     }
   ]
 }
