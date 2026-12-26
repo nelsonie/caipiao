@@ -24,7 +24,7 @@
       "lost": "3.95",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T08:30:16Z"
+    "fetched_at_utc": "2026-12-26T08:40:15Z"
   },
   "shuju": {
     "title": "圣克拉拉VS阿马多拉(2026/2027葡超)-数据分析-500彩票网",
@@ -753,22 +753,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.730↑",
-        "handicap": "平手/半球升",
-        "away_water": "1.200↓",
-        "time": "12-25 12:28"
-      },
-      "init": {
-        "home_water": "0.480",
-        "handicap": "平手",
-        "away_water": "1.810",
-        "time": "12-20 23:53"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -782,6 +766,22 @@
         "handicap": "半球",
         "away_water": "0.800",
         "time": "12-21 05:02"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.730↑",
+        "handicap": "平手/半球升",
+        "away_water": "1.200↓",
+        "time": "12-25 12:28"
+      },
+      "init": {
+        "home_water": "0.480",
+        "handicap": "平手",
+        "away_water": "1.810",
+        "time": "12-20 23:53"
       }
     },
     {
@@ -820,10 +820,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.700↓",
+        "home_water": "0.730↓",
         "handicap": "平手/半球降",
-        "away_water": "1.230↑",
-        "time": "12-26 16:26"
+        "away_water": "1.190↑",
+        "time": "12-26 16:32"
       },
       "init": {
         "home_water": "1.050",

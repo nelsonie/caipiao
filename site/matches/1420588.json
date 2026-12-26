@@ -24,7 +24,7 @@
       "lost": "2.92",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T08:30:08Z"
+    "fetched_at_utc": "2026-12-26T08:40:08Z"
   },
   "shuju": {
     "title": "托特纳姆热刺VS伯恩茅斯(2026/2027英超)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "0.950↑",
         "handicap": "平手/半球",
-        "away_water": "0.880↓",
-        "time": "12-26 16:28"
+        "away_water": "0.900↓",
+        "time": "12-26 16:38"
       },
       "init": {
         "home_water": "0.900",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.920↑",
-        "handicap": "平手/半球",
-        "away_water": "0.870↓",
-        "time": "12-26 16:20"
-      },
-      "init": {
-        "home_water": "0.900",
-        "handicap": "平手/半球",
-        "away_water": "0.890",
-        "time": "12-13 02:27"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "1.390",
         "time": "12-13 01:29"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.920↑",
+        "handicap": "平手/半球",
+        "away_water": "0.870↓",
+        "time": "12-26 16:20"
+      },
+      "init": {
+        "home_water": "0.900",
+        "handicap": "平手/半球",
+        "away_water": "0.890",
+        "time": "12-13 02:27"
       }
     },
     {
