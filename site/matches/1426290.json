@@ -24,7 +24,7 @@
       "lost": "3.50",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-26T13:50:08Z"
+    "fetched_at_utc": "2026-12-26T14:00:10Z"
   },
   "shuju": {
     "title": "斯托克城VS雷克斯汉姆(2026/2027英冠)-数据分析-500彩票网",
@@ -395,46 +395,11 @@
     },
     "lineup": {
       "home": {
-        "formation": "4-2-3-1",
+        "formation": null,
         "starters": [
           {
             "number": null,
-            "name": "15 乔治·赫斯特 前锋",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "10 裴峻浩 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "7 杰克·麦克林恩 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "22 尤尼奥尔·查马德乌 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "8 伊桑·加尔布雷斯 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "18 布松·拉瓦尔 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "21 卢卡·邦比诺 后卫",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "5 卢克·格雷厄姆 后卫",
+            "name": "1 维克托·约翰松 守门员",
             "position": null
           },
           {
@@ -444,21 +409,51 @@
           },
           {
             "number": null,
+            "name": "13 贾斯汀·德文尼 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "8 伊桑·加尔布雷斯 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "5 卢克·格雷厄姆 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "15 乔治·赫斯特 前锋",
+            "position": null
+          },
+          {
+            "number": null,
             "name": "2 本·约翰逊 后卫",
             "position": null
           },
           {
             "number": null,
-            "name": "1 维克托·约翰松 守门员",
+            "name": "18 布松·拉瓦尔 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "42 万·曼霍夫 前锋",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "7 杰克·麦克林恩 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "21 卢卡·邦比诺 后卫",
             "position": null
           }
         ],
         "subs": [
-          {
-            "number": null,
-            "name": "40 马克西姆·塔洛维耶罗夫 后卫",
-            "position": null
-          },
           {
             "number": null,
             "name": "19 托马斯·里戈 中场",
@@ -467,11 +462,6 @@
           {
             "number": null,
             "name": "4 本·皮尔森 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "42 万·曼霍夫 前锋",
             "position": null
           },
           {
@@ -486,11 +476,6 @@
           },
           {
             "number": null,
-            "name": "13 贾斯汀·德文尼 中场",
-            "position": null
-          },
-          {
-            "number": null,
             "name": "3 亚伦·克雷斯维尔 后卫",
             "position": null
           },
@@ -498,19 +483,29 @@
             "number": null,
             "name": "9 罗伯特·博泽尼克 前锋",
             "position": null
+          },
+          {
+            "number": null,
+            "name": "10 裴峻浩 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "40 马克西姆·塔洛维耶罗夫 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "22 尤尼奥尔·查马德乌 后卫",
+            "position": null
           }
         ],
         "injured": [],
         "suspended": []
       },
       "away": {
-        "formation": "3-4-2-1",
+        "formation": null,
         "starters": [
-          {
-            "number": null,
-            "name": "19 基弗·摩尔 前锋",
-            "position": null
-          },
           {
             "number": null,
             "name": "33 纳丹·布罗德黑德 中场",
@@ -518,17 +513,7 @@
           },
           {
             "number": null,
-            "name": "14 乔治·托马森 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "3 雅克·埃科米 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "8 本·怀特曼 中场",
+            "name": "4 麦克斯·克莱沃斯 后卫",
             "position": null
           },
           {
@@ -538,22 +523,37 @@
           },
           {
             "number": null,
-            "name": "12 伊萨·卡博雷 中场",
-            "position": null
-          },
-          {
-            "number": null,
             "name": "2 卡勒姆·道尔 后卫",
             "position": null
           },
           {
             "number": null,
-            "name": "6 乔·沃勒尔 后卫",
+            "name": "3 雅克·埃科米 后卫",
             "position": null
           },
           {
             "number": null,
-            "name": "4 麦克斯·克莱沃斯 后卫",
+            "name": "12 伊萨·卡博雷 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "19 基弗·摩尔 前锋",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "14 乔治·托马森 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "8 本·怀特曼 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "6 乔·沃勒尔 后卫",
             "position": null
           },
           {
@@ -566,6 +566,11 @@
           {
             "number": null,
             "name": "13 利贝拉托·卡卡切 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "11 卡达马特里 前锋",
             "position": null
           },
           {
@@ -601,11 +606,6 @@
           {
             "number": null,
             "name": "21 丹尼·沃德 守门员",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "11 卡达马特里 前锋",
             "position": null
           }
         ],
@@ -699,10 +699,10 @@
       "cid": "280",
       "company": "*冠",
       "live": {
-        "home_water": "0.860↓",
+        "home_water": "0.880↓",
         "handicap": "平手/半球",
-        "away_water": "1.020↑",
-        "time": "12-26 21:17"
+        "away_water": "1.000↑",
+        "time": "12-26 21:50"
       },
       "init": {
         "home_water": "0.890",
@@ -747,10 +747,10 @@
       "cid": "6",
       "company": "伟*",
       "live": {
-        "home_water": "0.820↓",
+        "home_water": "0.830↓",
         "handicap": "平手/半球",
-        "away_water": "0.980↑",
-        "time": "12-26 21:39"
+        "away_water": "0.970↑",
+        "time": "12-26 21:54"
       },
       "init": {
         "home_water": "0.880",
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.860↓",
         "handicap": "平手/半球",
-        "away_water": "1.070↑",
-        "time": "12-26 21:25"
+        "away_water": "1.040↑",
+        "time": "12-26 21:48"
       },
       "init": {
         "home_water": "0.880",
@@ -827,10 +827,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.860↓",
         "handicap": "平手/半球",
-        "away_water": "1.070↑",
-        "time": "12-26 21:26"
+        "away_water": "1.040↑",
+        "time": "12-26 21:50"
       },
       "init": {
         "home_water": "0.920",
@@ -859,10 +859,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.860↓",
+        "home_water": "0.880↓",
         "handicap": "平手/半球",
-        "away_water": "1.040↑",
-        "time": "12-26 21:40"
+        "away_water": "1.020↑",
+        "time": "12-26 21:52"
       },
       "init": {
         "home_water": "0.910",
@@ -1219,7 +1219,7 @@
     {
       "cid": "280",
       "company": "*冠",
-      "time": "2026-12-26 21:16:11",
+      "time": "2026-12-26 21:54:22",
       "odds": {
         "live": [
           "2.19",
@@ -1227,9 +1227,9 @@
           "3.35"
         ],
         "init": [
-          "2.16",
-          "2.99",
-          "3.50"
+          "2.17",
+          "3.00",
+          "3.45"
         ]
       },
       "prob": {
@@ -1239,9 +1239,9 @@
           "27.70%"
         ],
         "init": [
-          "42.74%",
-          "30.88%",
-          "26.38%"
+          "42.51%",
+          "30.75%",
+          "26.74%"
         ]
       },
       "ret": {
@@ -1249,7 +1249,7 @@
           "92.79%"
         ],
         "init": [
-          "92.33%"
+          "92.25%"
         ]
       },
       "kelly": {
@@ -1261,7 +1261,7 @@
         "init": [
           "0.93",
           "0.93",
-          "0.91"
+          "0.90"
         ]
       }
     },
@@ -1611,7 +1611,7 @@
     {
       "cid": "651",
       "company": "利*",
-      "time": "2026-12-26 21:14:30",
+      "time": "2026-12-26 21:57:58",
       "odds": {
         "live": [
           "2.13",
@@ -1620,8 +1620,8 @@
         ],
         "init": [
           "2.17",
-          "3.00",
-          "3.47"
+          "3.03",
+          "3.43"
         ]
       },
       "prob": {
@@ -1631,9 +1631,9 @@
           "27.88%"
         ],
         "init": [
-          "42.58%",
-          "30.80%",
-          "26.63%"
+          "42.57%",
+          "30.49%",
+          "26.93%"
         ]
       },
       "ret": {
@@ -1652,8 +1652,8 @@
         ],
         "init": [
           "0.93",
-          "0.93",
-          "0.90"
+          "0.94",
+          "0.89"
         ]
       }
     },
@@ -1807,7 +1807,7 @@
     {
       "cid": "140",
       "company": "M*************",
-      "time": "2026-12-26 21:24:25",
+      "time": "2026-12-26 21:47:42",
       "odds": {
         "live": [
           "2.15",
@@ -1815,9 +1815,9 @@
           "3.40"
         ],
         "init": [
-          "2.20",
+          "2.21",
           "3.05",
-          "3.35"
+          "3.30"
         ]
       },
       "prob": {
@@ -1827,9 +1827,9 @@
           "27.19%"
         ],
         "init": [
-          "42.05%",
-          "30.33%",
-          "27.62%"
+          "41.77%",
+          "30.26%",
+          "27.97%"
         ]
       },
       "ret": {
@@ -1837,7 +1837,7 @@
           "92.44%"
         ],
         "init": [
-          "92.51%"
+          "92.30%"
         ]
       },
       "kelly": {
@@ -1849,7 +1849,7 @@
         "init": [
           "0.95",
           "0.95",
-          "0.87"
+          "0.86"
         ]
       }
     },
@@ -1905,7 +1905,7 @@
     {
       "cid": "502",
       "company": "1**********",
-      "time": "2026-12-26 21:25:37",
+      "time": "2026-12-26 21:48:47",
       "odds": {
         "live": [
           "2.15",
@@ -1913,9 +1913,9 @@
           "3.40"
         ],
         "init": [
-          "2.20",
+          "2.21",
           "3.05",
-          "3.35"
+          "3.30"
         ]
       },
       "prob": {
@@ -1925,9 +1925,9 @@
           "27.19%"
         ],
         "init": [
-          "42.05%",
-          "30.33%",
-          "27.62%"
+          "41.77%",
+          "30.26%",
+          "27.97%"
         ]
       },
       "ret": {
@@ -1935,7 +1935,7 @@
           "92.44%"
         ],
         "init": [
-          "92.51%"
+          "92.30%"
         ]
       },
       "kelly": {
@@ -1947,7 +1947,7 @@
         "init": [
           "0.95",
           "0.95",
-          "0.87"
+          "0.86"
         ]
       }
     },
