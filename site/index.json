@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T12:20:11Z",
+  "last_updated_utc": "2026-12-27T12:30:12Z",
   "matches": [
     {
       "xml_id": "2043698",
@@ -45,10 +45,10 @@
       "league": "英格兰超级联赛",
       "home": "考文垂",
       "away": "切尔西",
-      "spf_win": "2.29",
+      "spf_win": "2.20",
       "spf_draw": "3.10",
-      "spf_lost": "2.63",
-      "spf_updated": "2026-12-27 15:25:52",
+      "spf_lost": "2.76",
+      "spf_updated": "2026-12-27 20:17:45",
       "gameid": "1420563",
       "kickoff_cst": "2026-12-27 22:00",
       "matchnum_label": "周日003",
@@ -81,10 +81,10 @@
       "league": "英格兰超级联赛",
       "home": "曼彻斯特联",
       "away": "诺丁汉森林",
-      "spf_win": "3.70",
-      "spf_draw": "3.40",
-      "spf_lost": "1.74",
-      "spf_updated": "2026-12-27 19:32:25",
+      "spf_win": "3.80",
+      "spf_draw": "3.43",
+      "spf_lost": "1.71",
+      "spf_updated": "2026-12-27 20:25:35",
       "gameid": "1420583",
       "kickoff_cst": "2026-12-28 00:30",
       "matchnum_label": "周日005",
@@ -128,22 +128,22 @@
       "away_team_id": "13280"
     },
     {
-      "xml_id": "2043706",
-      "matchnum": "1003",
+      "xml_id": "2043705",
+      "matchnum": "1002",
       "date": "2026-12-29",
       "dayofweek": "星期二",
       "league": "葡萄牙超级联赛",
-      "home": "吉维森特",
-      "away": "阿罗卡",
-      "spf_win": "4.00",
-      "spf_draw": "3.40",
-      "spf_lost": "1.68",
-      "spf_updated": "2026-12-26 09:35:03",
-      "gameid": "1438271",
-      "kickoff_cst": "2026-12-29 02:45",
-      "matchnum_label": "周一003",
-      "home_team_id": "1263",
-      "away_team_id": "5551"
+      "home": "马里迪莫",
+      "away": "布拉加",
+      "spf_win": "2.25",
+      "spf_draw": "3.20",
+      "spf_lost": "2.62",
+      "spf_updated": "2026-12-27 12:59:11",
+      "gameid": "1438273",
+      "kickoff_cst": "2026-12-29 02:00",
+      "matchnum_label": "周一002",
+      "home_team_id": "1050",
+      "away_team_id": "719"
     }
   ]
 }
