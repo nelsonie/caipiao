@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T08:30:11Z",
+  "last_updated_utc": "2026-12-27T08:40:11Z",
   "matches": [
     {
       "xml_id": "2043698",
@@ -27,10 +27,10 @@
       "league": "澳大利亚超级联赛",
       "home": "阿德莱德联",
       "away": "中央海岸水手",
-      "spf_win": "2.92",
-      "spf_draw": "4.10",
-      "spf_lost": "1.81",
-      "spf_updated": "2026-12-27 16:10:38",
+      "spf_win": "2.82",
+      "spf_draw": "4.05",
+      "spf_lost": "1.86",
+      "spf_updated": "2026-12-27 16:33:24",
       "gameid": "1450968",
       "kickoff_cst": "2026-12-27 17:00",
       "matchnum_label": "周日002",
@@ -108,24 +108,6 @@
       "matchnum_label": "周日006",
       "home_team_id": "516",
       "away_team_id": "554"
-    },
-    {
-      "xml_id": "2043704",
-      "matchnum": "1001",
-      "date": "2026-12-28",
-      "dayofweek": "星期一",
-      "league": "澳大利亚超级联赛",
-      "home": "悉尼FC",
-      "away": "麦克阿瑟FC",
-      "spf_win": "3.11",
-      "spf_draw": "3.40",
-      "spf_lost": "1.91",
-      "spf_updated": "2026-12-27 12:57:37",
-      "gameid": "1450921",
-      "kickoff_cst": "2026-12-28 16:00",
-      "matchnum_label": "周一001",
-      "home_team_id": "3302",
-      "away_team_id": "13280"
     },
     {
       "xml_id": "2043706",
