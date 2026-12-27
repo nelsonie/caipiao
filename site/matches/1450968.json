@@ -24,7 +24,7 @@
       "lost": "3.55",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-27T01:20:06Z"
+    "fetched_at_utc": "2026-12-27T01:30:06Z"
   },
   "shuju": {
     "title": "阿德莱德联VS中央海岸水手(2026/2027澳超)-数据分析-500彩票网",
@@ -647,10 +647,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "1.000↑",
         "handicap": "半球/一球降",
-        "away_water": "0.830↓",
-        "time": "12-27 03:37"
+        "away_water": "0.800↓",
+        "time": "12-27 09:25"
       },
       "init": {
         "home_water": "0.850",
@@ -708,22 +708,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.990↑",
-        "handicap": "半球/一球降",
-        "away_water": "0.810↓",
-        "time": "12-27 09:17"
-      },
-      "init": {
-        "home_water": "0.870",
-        "handicap": "一球",
-        "away_water": "0.920",
-        "time": "12-13 20:48"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -737,6 +721,22 @@
         "handicap": "球半",
         "away_water": "0.660",
         "time": "12-13 18:37"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.990↑",
+        "handicap": "半球/一球降",
+        "away_water": "0.810↓",
+        "time": "12-27 09:21"
+      },
+      "init": {
+        "home_water": "0.870",
+        "handicap": "一球",
+        "away_water": "0.920",
+        "time": "12-13 20:48"
       }
     },
     {
@@ -823,10 +823,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "1.010↑",
+        "home_water": "1.000↑",
         "handicap": "半球/一球降",
-        "away_water": "0.800↓",
-        "time": "12-27 09:17"
+        "away_water": "0.810↓",
+        "time": "12-27 09:20"
       },
       "init": {
         "home_water": "0.800",
@@ -1297,7 +1297,7 @@
     {
       "cid": "6",
       "company": "伟*",
-      "time": "2026-12-27 03:55:05",
+      "time": "2026-12-27 09:21:54",
       "odds": {
         "live": [
           "1.53",
