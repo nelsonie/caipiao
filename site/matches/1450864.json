@@ -24,7 +24,7 @@
       "lost": "3.73",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-27T07:10:06Z"
+    "fetched_at_utc": "2026-12-27T07:20:06Z"
   },
   "shuju": {
     "title": "墨尔本城VS奥克兰FC(2026/2027澳超)-数据分析-500彩票网",
@@ -494,13 +494,8 @@
         "suspended": []
       },
       "away": {
-        "formation": "3-4-3",
+        "formation": "3-5-2",
         "starters": [
-          {
-            "number": null,
-            "name": "10 拉克伦·贝利斯 前锋",
-            "position": null
-          },
           {
             "number": null,
             "name": "35 乔蒂·比多伊斯 前锋",
@@ -514,6 +509,11 @@
           {
             "number": null,
             "name": "8 费利佩·加莱戈斯 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "10 拉克伦·贝利斯 中场",
             "position": null
           },
           {
