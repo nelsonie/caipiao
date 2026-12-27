@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T04:00:10Z",
+  "last_updated_utc": "2026-12-27T04:10:12Z",
   "matches": [
     {
       "xml_id": "2043698",
@@ -9,10 +9,10 @@
       "league": "澳大利亚超级联赛",
       "home": "墨尔本城",
       "away": "奥克兰FC",
-      "spf_win": "3.85",
-      "spf_draw": "3.65",
-      "spf_lost": "1.65",
-      "spf_updated": "2026-12-27 11:31:16",
+      "spf_win": "3.92",
+      "spf_draw": "3.75",
+      "spf_lost": "1.62",
+      "spf_updated": "2026-12-27 12:04:57",
       "gameid": "1450864",
       "kickoff_cst": "2026-12-27 15:00",
       "matchnum_label": "周日001",
@@ -27,10 +27,10 @@
       "league": "澳大利亚超级联赛",
       "home": "阿德莱德联",
       "away": "中央海岸水手",
-      "spf_win": "3.12",
-      "spf_draw": "3.80",
-      "spf_lost": "1.80",
-      "spf_updated": "2026-12-27 11:30:34",
+      "spf_win": "3.20",
+      "spf_draw": "3.82",
+      "spf_lost": "1.77",
+      "spf_updated": "2026-12-27 12:03:58",
       "gameid": "1450968",
       "kickoff_cst": "2026-12-27 17:00",
       "matchnum_label": "周日002",
@@ -162,24 +162,6 @@
       "matchnum_label": "周一003",
       "home_team_id": "1263",
       "away_team_id": "5551"
-    },
-    {
-      "xml_id": "2043707",
-      "matchnum": "1004",
-      "date": "2026-12-29",
-      "dayofweek": "星期二",
-      "league": "葡萄牙超级联赛",
-      "home": "波尔图",
-      "away": "葡萄牙国民",
-      "spf_win": "1.82",
-      "spf_draw": "4.15",
-      "spf_lost": "2.87",
-      "spf_updated": "2026-12-26 09:35:03",
-      "gameid": "1438269",
-      "kickoff_cst": "2026-12-29 04:45",
-      "matchnum_label": "周一004",
-      "home_team_id": "694",
-      "away_team_id": "1099"
     }
   ]
 }
