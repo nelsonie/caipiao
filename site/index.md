@@ -1,5 +1,5 @@
 ---
-last_updated_utc: '2026-12-28T15:50:05Z'
+last_updated_utc: '2026-12-28T16:00:05Z'
 total_matches: 5
 leagues_covered:
 - 澳大利亚超级联赛
