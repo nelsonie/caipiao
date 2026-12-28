@@ -24,7 +24,7 @@
       "lost": "1.47",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-28T03:30:06Z"
+    "fetched_at_utc": "2026-12-28T03:40:07Z"
   },
   "shuju": {
     "title": "马里迪莫VS布拉加(2026/2027葡超)-数据分析-500彩票网",
@@ -724,10 +724,10 @@
       "cid": "280",
       "company": "*冠",
       "live": {
-        "home_water": "0.890↓",
+        "home_water": "0.920↓",
         "handicap": "受半球/一球",
-        "away_water": "0.990↑",
-        "time": "12-28 00:28"
+        "away_water": "0.960↑",
+        "time": "12-28 11:39"
       },
       "init": {
         "home_water": "0.970",
@@ -753,22 +753,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.940↑",
-        "handicap": "受半球/一球升",
-        "away_water": "0.930↓",
-        "time": "12-27 23:55"
-      },
-      "init": {
-        "home_water": "0.600",
-        "handicap": "受球半",
-        "away_water": "1.450",
-        "time": "12-21 20:02"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -782,6 +766,22 @@
         "handicap": "受一球",
         "away_water": "0.890",
         "time": "12-21 20:37"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.940↑",
+        "handicap": "受半球/一球升",
+        "away_water": "0.930↓",
+        "time": "12-27 23:55"
+      },
+      "init": {
+        "home_water": "0.600",
+        "handicap": "受球半",
+        "away_water": "1.450",
+        "time": "12-21 20:02"
       }
     },
     {
