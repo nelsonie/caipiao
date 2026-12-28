@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-28T10:30:06Z",
+  "last_updated_utc": "2026-12-28T10:40:10Z",
   "matches": [
     {
       "xml_id": "2043704",
@@ -72,24 +72,6 @@
       "matchnum_label": "周一004",
       "home_team_id": "694",
       "away_team_id": "1099"
-    },
-    {
-      "xml_id": "2043754",
-      "matchnum": "2001",
-      "date": "2026-12-29",
-      "dayofweek": "星期二",
-      "league": "澳大利亚超级联赛",
-      "home": "墨尔本胜利",
-      "away": "惠灵顿凤凰",
-      "spf_win": "4.17",
-      "spf_draw": "3.80",
-      "spf_lost": "1.57",
-      "spf_updated": "2026-12-28 13:43:14",
-      "gameid": "1450935",
-      "kickoff_cst": "2026-12-29 16:45",
-      "matchnum_label": "周二001",
-      "home_team_id": "3615",
-      "away_team_id": "4577"
     }
   ]
 }
