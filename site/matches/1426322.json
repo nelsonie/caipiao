@@ -24,7 +24,7 @@
       "lost": "1.42",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T05:40:09Z"
+    "fetched_at_utc": "2026-12-29T05:50:10Z"
   },
   "shuju": {
     "title": "沃特福德VS狼队(2026/2027英冠)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.880↓",
+        "home_water": "0.850↓",
         "handicap": "受一球",
-        "away_water": "0.980↑",
-        "time": "12-29 12:21"
+        "away_water": "1.000↑",
+        "time": "12-29 13:48"
       },
       "init": {
         "home_water": "1.050",
@@ -715,32 +715,16 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "0.850↓",
+        "home_water": "0.830↓",
         "handicap": "受一球",
-        "away_water": "1.010↑",
-        "time": "12-29 12:05"
+        "away_water": "1.030↑",
+        "time": "12-29 13:48"
       },
       "init": {
         "home_water": "1.030",
         "handicap": "受一球",
         "away_water": "0.810",
         "time": "12-27 05:18"
-      }
-    },
-    {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.880↓",
-        "handicap": "受一球降",
-        "away_water": "0.850↑",
-        "time": "12-28 21:13"
-      },
-      "init": {
-        "home_water": "3.000",
-        "handicap": "平手",
-        "away_water": "0.190",
-        "time": "12-24 22:02"
       }
     },
     {
@@ -760,13 +744,29 @@
       }
     },
     {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.880↓",
+        "handicap": "受一球降",
+        "away_water": "0.850↑",
+        "time": "12-28 21:13"
+      },
+      "init": {
+        "home_water": "3.000",
+        "handicap": "平手",
+        "away_water": "0.190",
+        "time": "12-24 22:02"
+      }
+    },
+    {
       "cid": "1055",
       "company": "P*********",
       "live": {
-        "home_water": "0.880↓",
+        "home_water": "0.850↓",
         "handicap": "受一球",
-        "away_water": "1.000↑",
-        "time": "12-29 13:11"
+        "away_water": "1.040↑",
+        "time": "12-29 13:48"
       },
       "init": {
         "home_water": "1.050",
@@ -859,10 +859,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.890↓",
+        "home_water": "0.870↓",
         "handicap": "受一球",
-        "away_water": "1.010↑",
-        "time": "12-29 13:35"
+        "away_water": "1.030↑",
+        "time": "12-29 13:48"
       },
       "init": {
         "home_water": "1.020",

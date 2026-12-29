@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T05:40:15Z",
+  "last_updated_utc": "2026-12-29T05:50:16Z",
   "matches": [
     {
       "xml_id": "2043754",
@@ -108,24 +108,6 @@
       "matchnum_label": "周二006",
       "home_team_id": "1095",
       "away_team_id": "704"
-    },
-    {
-      "xml_id": "2043760",
-      "matchnum": "2007",
-      "date": "2026-12-30",
-      "dayofweek": "星期三",
-      "league": "英格兰冠军联赛",
-      "home": "诺维奇",
-      "away": "查尔顿",
-      "spf_win": "2.24",
-      "spf_draw": "3.49",
-      "spf_lost": "2.46",
-      "spf_updated": "2026-12-29 09:58:06",
-      "gameid": "1426314",
-      "kickoff_cst": "2026-12-30 03:45",
-      "matchnum_label": "周二007",
-      "home_team_id": "1144",
-      "away_team_id": "740"
     },
     {
       "xml_id": "2043761",
@@ -326,24 +308,6 @@
       "away_team_id": "466"
     },
     {
-      "xml_id": "2043772",
-      "matchnum": "3003",
-      "date": "2026-12-31",
-      "dayofweek": "星期四",
-      "league": "英格兰超级联赛",
-      "home": "考文垂",
-      "away": "布伦特福德",
-      "spf_win": "2.00",
-      "spf_draw": "3.55",
-      "spf_lost": "2.80",
-      "spf_updated": "2026-12-29 09:58:06",
-      "gameid": "1420693",
-      "kickoff_cst": "2026-12-31 03:30",
-      "matchnum_label": "周三003",
-      "home_team_id": "930",
-      "away_team_id": "1361"
-    },
-    {
       "xml_id": "2043773",
       "matchnum": "3004",
       "date": "2026-12-31",
@@ -396,24 +360,6 @@
       "matchnum_label": "周三006",
       "home_team_id": "811",
       "away_team_id": "554"
-    },
-    {
-      "xml_id": "2043776",
-      "matchnum": "3007",
-      "date": "2026-12-31",
-      "dayofweek": "星期四",
-      "league": "英格兰超级联赛",
-      "home": "阿斯顿维拉",
-      "away": "利物浦",
-      "spf_win": "1.50",
-      "spf_draw": "4.20",
-      "spf_lost": "4.30",
-      "spf_updated": "2026-12-29 09:58:06",
-      "gameid": "1420595",
-      "kickoff_cst": "2026-12-31 04:15",
-      "matchnum_label": "周三007",
-      "home_team_id": "555",
-      "away_team_id": "1011"
     },
     {
       "xml_id": "2043777",
