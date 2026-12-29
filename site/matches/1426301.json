@@ -24,7 +24,7 @@
       "lost": "3.00",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T07:10:07Z"
+    "fetched_at_utc": "2026-12-29T07:20:07Z"
   },
   "shuju": {
     "title": "伯恩利VS林肯城(2026/2027英冠)-数据分析-500彩票网",
@@ -684,22 +684,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.900↑",
-        "handicap": "平手/半球降",
-        "away_water": "0.890↓",
-        "time": "12-29 14:35"
-      },
-      "init": {
-        "home_water": "0.860",
-        "handicap": "半球",
-        "away_water": "0.930",
-        "time": "12-26 19:48"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -713,6 +697,22 @@
         "handicap": "平手",
         "away_water": "1.770",
         "time": "12-23 04:00"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.900↑",
+        "handicap": "平手/半球降",
+        "away_water": "0.890↓",
+        "time": "12-29 14:35"
+      },
+      "init": {
+        "home_water": "0.860",
+        "handicap": "半球",
+        "away_water": "0.930",
+        "time": "12-26 19:48"
       }
     },
     {
@@ -751,10 +751,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "1.260↑",
-        "handicap": "半球升",
-        "away_water": "0.690↓",
-        "time": "12-29 14:52"
+        "home_water": "0.950↓",
+        "handicap": "平手/半球",
+        "away_water": "0.950↑",
+        "time": "12-29 15:15"
       },
       "init": {
         "home_water": "0.960",
@@ -767,10 +767,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.940↓",
+        "home_water": "0.950↓",
         "handicap": "平手/半球",
-        "away_water": "0.960↑",
-        "time": "12-29 14:50"
+        "away_water": "0.950↑",
+        "time": "12-29 15:14"
       },
       "init": {
         "home_water": "0.960",
