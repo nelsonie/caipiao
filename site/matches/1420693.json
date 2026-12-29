@@ -24,7 +24,7 @@
       "lost": "1.59",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T07:40:14Z"
+    "fetched_at_utc": "2026-12-29T07:50:12Z"
   },
   "shuju": {
     "title": "考文垂VS布伦特福德(2026/2027英超)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.830↑",
-        "handicap": "受半球/一球",
-        "away_water": "0.970↓",
-        "time": "12-29 15:29"
-      },
-      "init": {
-        "home_water": "0.820",
-        "handicap": "受半球/一球",
-        "away_water": "0.980",
-        "time": "12-20 02:36"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "受半球/一球",
         "away_water": "1.010",
         "time": "12-20 01:43"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.830↑",
+        "handicap": "受半球/一球",
+        "away_water": "0.970↓",
+        "time": "12-29 15:29"
+      },
+      "init": {
+        "home_water": "0.820",
+        "handicap": "受半球/一球",
+        "away_water": "0.980",
+        "time": "12-20 02:36"
       }
     },
     {
@@ -827,10 +827,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.900↓",
+        "home_water": "0.890↓",
         "handicap": "受半球/一球降",
-        "away_water": "1.000↑",
-        "time": "12-29 13:10"
+        "away_water": "1.010↑",
+        "time": "12-29 15:44"
       },
       "init": {
         "home_water": "1.020",
