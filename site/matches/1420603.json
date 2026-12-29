@@ -24,7 +24,7 @@
       "lost": "1.51",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T06:50:10Z"
+    "fetched_at_utc": "2026-12-29T07:00:11Z"
   },
   "shuju": {
     "title": "埃弗顿VS曼彻斯特城(2026/2027英超)-数据分析-500彩票网",
@@ -728,6 +728,22 @@
       }
     },
     {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.830↓",
+        "handicap": "受一球降",
+        "away_water": "1.000↑",
+        "time": "12-29 14:58"
+      },
+      "init": {
+        "home_water": "1.040",
+        "handicap": "受半球/一球",
+        "away_water": "0.900",
+        "time": "12-18 19:40"
+      }
+    },
+    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -741,22 +757,6 @@
         "handicap": "受半球/一球",
         "away_water": "0.810",
         "time": "12-20 01:06"
-      }
-    },
-    {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.820↓",
-        "handicap": "受一球降",
-        "away_water": "0.990↑",
-        "time": "12-29 02:10"
-      },
-      "init": {
-        "home_water": "1.040",
-        "handicap": "受半球/一球",
-        "away_water": "0.900",
-        "time": "12-18 19:40"
       }
     },
     {
