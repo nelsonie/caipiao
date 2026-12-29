@@ -24,7 +24,7 @@
       "lost": "5.55",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T03:10:08Z"
+    "fetched_at_utc": "2026-12-29T03:20:08Z"
   },
   "shuju": {
     "title": "诺维奇VS查尔顿(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.810↓",
-        "handicap": "一球降",
-        "away_water": "0.990↑",
-        "time": "12-29 10:16"
-      },
-      "init": {
-        "home_water": "1.010",
-        "handicap": "一球/球半",
-        "away_water": "0.790",
-        "time": "12-26 19:48"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "球半",
         "away_water": "0.630",
         "time": "12-26 19:01"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.810↓",
+        "handicap": "一球降",
+        "away_water": "0.990↑",
+        "time": "12-29 10:16"
+      },
+      "init": {
+        "home_water": "1.010",
+        "handicap": "一球/球半",
+        "away_water": "0.790",
+        "time": "12-26 19:48"
       }
     },
     {
@@ -827,10 +827,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.780↓",
+        "home_water": "0.820↓",
         "handicap": "一球降",
-        "away_water": "1.020↑",
-        "time": "12-29 08:20"
+        "away_water": "0.970↑",
+        "time": "12-29 11:12"
       },
       "init": {
         "home_water": "0.960",
