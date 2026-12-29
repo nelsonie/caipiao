@@ -24,7 +24,7 @@
       "lost": "2.22",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T07:00:06Z"
+    "fetched_at_utc": "2026-12-29T07:10:06Z"
   },
   "shuju": {
     "title": "卡萨匹亚VS法马利康(2026/2027葡超)-数据分析-500彩票网",
@@ -753,22 +753,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.790↑",
-        "handicap": "受平手/半球升",
-        "away_water": "1.100↓",
-        "time": "12-29 00:58"
-      },
-      "init": {
-        "home_water": "0.590",
-        "handicap": "受半球/一球",
-        "away_water": "1.480",
-        "time": "12-21 20:57"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -782,6 +766,22 @@
         "handicap": "受平手/半球",
         "away_water": "0.820",
         "time": "12-22 03:12"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.790↑",
+        "handicap": "受平手/半球升",
+        "away_water": "1.100↓",
+        "time": "12-29 00:58"
+      },
+      "init": {
+        "home_water": "0.590",
+        "handicap": "受半球/一球",
+        "away_water": "1.480",
+        "time": "12-21 20:57"
       }
     },
     {
@@ -820,10 +820,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.730↓",
-        "handicap": "受平手/半球",
-        "away_water": "1.200↑",
-        "time": "12-29 14:52"
+        "home_water": "1.050↑",
+        "handicap": "平手升",
+        "away_water": "0.850↓",
+        "time": "12-29 15:01"
       },
       "init": {
         "home_water": "0.780",
@@ -836,10 +836,10 @@
       "cid": "122",
       "company": "香***",
       "live": {
-        "home_water": "0.770",
+        "home_water": "0.730↓",
         "handicap": "受平手/半球",
-        "away_water": "1.030↑",
-        "time": "12-29 11:35"
+        "away_water": "1.090↑",
+        "time": "12-29 15:07"
       },
       "init": {
         "home_water": "0.770",
