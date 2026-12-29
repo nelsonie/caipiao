@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-29T02:50:06Z'
-total_matches: 1
-leagues_covered:
-- 澳大利亚超级联赛
+last_updated_utc: '2026-12-29T03:00:05Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 澳大利亚超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 2001 | 2026-12-29 星期二 | 墨尔本胜利 vs 惠灵顿凤凰 | 4.28/3.90/1.54 | [1450935](matches/1450935.md) |
