@@ -24,7 +24,7 @@
       "lost": "2.32",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T03:30:11Z"
+    "fetched_at_utc": "2026-12-29T03:40:13Z"
   },
   "shuju": {
     "title": "南安普敦VS西汉姆联(2026/2027英冠)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.930↑",
         "handicap": "平手升",
-        "away_water": "0.900↓",
-        "time": "12-29 10:21"
+        "away_water": "0.930↓",
+        "time": "12-29 11:37"
       },
       "init": {
         "home_water": "0.800",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.930↑",
-        "handicap": "平手",
-        "away_water": "0.800↓",
-        "time": "12-27 03:33"
-      },
-      "init": {
-        "home_water": "0.890",
-        "handicap": "平手",
-        "away_water": "0.840",
-        "time": "12-23 04:27"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "0.860",
         "time": "12-26 19:48"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.930↑",
+        "handicap": "平手",
+        "away_water": "0.800↓",
+        "time": "12-27 03:33"
+      },
+      "init": {
+        "home_water": "0.890",
+        "handicap": "平手",
+        "away_water": "0.840",
+        "time": "12-23 04:27"
       }
     },
     {

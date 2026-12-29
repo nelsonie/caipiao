@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T03:30:16Z",
+  "last_updated_utc": "2026-12-29T03:40:18Z",
   "matches": [
     {
       "xml_id": "2043754",
@@ -360,24 +360,6 @@
       "matchnum_label": "周三004",
       "home_team_id": "516",
       "away_team_id": "667"
-    },
-    {
-      "xml_id": "2043774",
-      "matchnum": "3005",
-      "date": "2026-12-31",
-      "dayofweek": "星期四",
-      "league": "英格兰超级联赛",
-      "home": "纽卡斯尔联",
-      "away": "诺丁汉森林",
-      "spf_win": "3.92",
-      "spf_draw": "3.60",
-      "spf_lost": "1.65",
-      "spf_updated": "2026-12-29 09:58:06",
-      "gameid": "1420615",
-      "kickoff_cst": "2026-12-31 03:30",
-      "matchnum_label": "周三005",
-      "home_team_id": "1137",
-      "away_team_id": "1142"
     },
     {
       "xml_id": "2043775",
