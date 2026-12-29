@@ -24,7 +24,7 @@
       "lost": "2.06",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-29T06:20:09Z"
+    "fetched_at_utc": "2026-12-29T06:30:09Z"
   },
   "shuju": {
     "title": "德比郡VS谢菲尔德联(2026/2027英冠)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.930",
+        "home_water": "1.030↑",
         "handicap": "受平手/半球",
-        "away_water": "0.930",
-        "time": "12-29 13:28"
+        "away_water": "0.830↓",
+        "time": "12-29 14:23"
       },
       "init": {
         "home_water": "0.930",
@@ -683,10 +683,10 @@
       "cid": "4",
       "company": "I**********",
       "live": {
-        "home_water": "1.200↑",
-        "handicap": "平手升",
-        "away_water": "0.600↓",
-        "time": "12-27 06:35"
+        "home_water": "0.650",
+        "handicap": "受半球",
+        "away_water": "1.100",
+        "time": "12-29 14:19"
       },
       "init": {
         "home_water": "0.650",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.970↑",
-        "handicap": "受平手/半球",
-        "away_water": "0.830↓",
-        "time": "12-29 14:10"
-      },
-      "init": {
-        "home_water": "0.890",
-        "handicap": "受平手/半球",
-        "away_water": "0.900",
-        "time": "12-26 20:01"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "0.570",
         "time": "12-23 04:16"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.970↑",
+        "handicap": "受平手/半球",
+        "away_water": "0.830↓",
+        "time": "12-29 14:10"
+      },
+      "init": {
+        "home_water": "0.890",
+        "handicap": "受平手/半球",
+        "away_water": "0.900",
+        "time": "12-26 20:01"
       }
     },
     {
