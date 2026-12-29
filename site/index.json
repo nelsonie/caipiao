@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T11:20:17Z",
+  "last_updated_utc": "2026-12-29T11:30:15Z",
   "matches": [
     {
       "xml_id": "2043754",
@@ -99,10 +99,10 @@
       "league": "英格兰冠军联赛",
       "home": "米德尔斯堡",
       "away": "博尔顿",
-      "spf_win": "1.78",
-      "spf_draw": "3.80",
+      "spf_win": "1.80",
+      "spf_draw": "3.71",
       "spf_lost": "3.18",
-      "spf_updated": "2026-12-29 09:58:06",
+      "spf_updated": "2026-12-29 19:22:07",
       "gameid": "1426307",
       "kickoff_cst": "2026-12-30 03:45",
       "matchnum_label": "周二006",
@@ -290,6 +290,24 @@
       "away_team_id": "1000"
     },
     {
+      "xml_id": "2043770",
+      "matchnum": "3001",
+      "date": "2026-12-30",
+      "dayofweek": "星期三",
+      "league": "澳大利亚超级联赛",
+      "home": "布里斯班狮吼",
+      "away": "珀斯光荣",
+      "spf_win": "3.17",
+      "spf_draw": "3.60",
+      "spf_lost": "1.83",
+      "spf_updated": "2026-12-29 09:58:06",
+      "gameid": "1450916",
+      "kickoff_cst": "2026-12-30 16:40",
+      "matchnum_label": "周三001",
+      "home_team_id": "3618",
+      "away_team_id": "3619"
+    },
+    {
       "xml_id": "2043771",
       "matchnum": "3002",
       "date": "2026-12-31",
@@ -344,6 +362,24 @@
       "away_team_id": "667"
     },
     {
+      "xml_id": "2043774",
+      "matchnum": "3005",
+      "date": "2026-12-31",
+      "dayofweek": "星期四",
+      "league": "英格兰超级联赛",
+      "home": "纽卡斯尔联",
+      "away": "诺丁汉森林",
+      "spf_win": "3.92",
+      "spf_draw": "3.60",
+      "spf_lost": "1.65",
+      "spf_updated": "2026-12-29 09:58:06",
+      "gameid": "1420615",
+      "kickoff_cst": "2026-12-31 03:30",
+      "matchnum_label": "周三005",
+      "home_team_id": "1137",
+      "away_team_id": "1142"
+    },
+    {
       "xml_id": "2043775",
       "matchnum": "3006",
       "date": "2026-12-31",
@@ -378,6 +414,24 @@
       "matchnum_label": "周三007",
       "home_team_id": "555",
       "away_team_id": "1011"
+    },
+    {
+      "xml_id": "2043777",
+      "matchnum": "3008",
+      "date": "2026-12-31",
+      "dayofweek": "星期四",
+      "league": "英格兰超级联赛",
+      "home": "伊普斯维奇",
+      "away": "切尔西",
+      "spf_win": "2.28",
+      "spf_draw": "3.50",
+      "spf_lost": "2.42",
+      "spf_updated": "2026-12-29 09:58:06",
+      "gameid": "1420611",
+      "kickoff_cst": "2026-12-31 04:15",
+      "matchnum_label": "周三008",
+      "home_team_id": "1314",
+      "away_team_id": "1173"
     }
   ]
 }
