@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T11:00:16Z",
+  "last_updated_utc": "2026-12-29T11:10:20Z",
   "matches": [
     {
       "xml_id": "2043754",
@@ -118,9 +118,9 @@
       "home": "诺维奇",
       "away": "查尔顿",
       "spf_win": "2.38",
-      "spf_draw": "3.20",
-      "spf_lost": "2.46",
-      "spf_updated": "2026-12-29 16:49:00",
+      "spf_draw": "3.06",
+      "spf_lost": "2.55",
+      "spf_updated": "2026-12-29 18:57:55",
       "gameid": "1426314",
       "kickoff_cst": "2026-12-30 03:45",
       "matchnum_label": "周二007",
@@ -136,9 +136,9 @@
       "home": "斯旺西",
       "away": "女王公园巡游者",
       "spf_win": "3.75",
-      "spf_draw": "3.65",
-      "spf_lost": "1.67",
-      "spf_updated": "2026-12-29 15:52:12",
+      "spf_draw": "3.60",
+      "spf_lost": "1.68",
+      "spf_updated": "2026-12-29 19:00:31",
       "gameid": "1426333",
       "kickoff_cst": "2026-12-30 03:45",
       "matchnum_label": "周二008",
@@ -360,24 +360,6 @@
       "matchnum_label": "周三004",
       "home_team_id": "516",
       "away_team_id": "667"
-    },
-    {
-      "xml_id": "2043774",
-      "matchnum": "3005",
-      "date": "2026-12-31",
-      "dayofweek": "星期四",
-      "league": "英格兰超级联赛",
-      "home": "纽卡斯尔联",
-      "away": "诺丁汉森林",
-      "spf_win": "3.92",
-      "spf_draw": "3.60",
-      "spf_lost": "1.65",
-      "spf_updated": "2026-12-29 09:58:06",
-      "gameid": "1420615",
-      "kickoff_cst": "2026-12-31 03:30",
-      "matchnum_label": "周三005",
-      "home_team_id": "1137",
-      "away_team_id": "1142"
     },
     {
       "xml_id": "2043775",
