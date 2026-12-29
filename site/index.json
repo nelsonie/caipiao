@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T12:40:16Z",
+  "last_updated_utc": "2026-12-29T12:50:16Z",
   "matches": [
     {
       "xml_id": "2043754",
@@ -326,6 +326,24 @@
       "away_team_id": "466"
     },
     {
+      "xml_id": "2043772",
+      "matchnum": "3003",
+      "date": "2026-12-31",
+      "dayofweek": "星期四",
+      "league": "英格兰超级联赛",
+      "home": "考文垂",
+      "away": "布伦特福德",
+      "spf_win": "2.00",
+      "spf_draw": "3.55",
+      "spf_lost": "2.80",
+      "spf_updated": "2026-12-29 09:58:06",
+      "gameid": "1420693",
+      "kickoff_cst": "2026-12-31 03:30",
+      "matchnum_label": "周三003",
+      "home_team_id": "930",
+      "away_team_id": "1361"
+    },
+    {
       "xml_id": "2043773",
       "matchnum": "3004",
       "date": "2026-12-31",
@@ -369,10 +387,10 @@
       "league": "英格兰超级联赛",
       "home": "富勒姆",
       "away": "阿森纳",
-      "spf_win": "2.60",
-      "spf_draw": "3.35",
-      "spf_lost": "2.19",
-      "spf_updated": "2026-12-29 09:58:06",
+      "spf_win": "2.65",
+      "spf_draw": "3.40",
+      "spf_lost": "2.14",
+      "spf_updated": "2026-12-29 20:39:03",
       "gameid": "1420605",
       "kickoff_cst": "2026-12-31 03:30",
       "matchnum_label": "周三006",
