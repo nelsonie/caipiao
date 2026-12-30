@@ -24,7 +24,7 @@
       "lost": "1.57",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-30T07:50:09Z"
+    "fetched_at_utc": "2026-12-30T08:00:24Z"
   },
   "shuju": {
     "title": "中央海岸水手VS墨尔本城(2026/2027澳超)-数据分析-500彩票网",
@@ -647,10 +647,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "1.000↑",
+        "home_water": "1.030↑",
         "handicap": "受半球/一球降",
-        "away_water": "0.800↓",
-        "time": "12-30 15:39"
+        "away_water": "0.780↓",
+        "time": "12-30 15:49"
       },
       "init": {
         "home_water": "0.980",
@@ -708,22 +708,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "1.000↓",
-        "handicap": "受半球/一球降",
-        "away_water": "0.860↑",
-        "time": "12-29 16:48"
-      },
-      "init": {
-        "home_water": "2.030",
-        "handicap": "平手",
-        "away_water": "0.420",
-        "time": "12-20 18:37"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -737,6 +721,22 @@
         "handicap": "受半球/一球",
         "away_water": "1.010",
         "time": "12-20 19:43"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "1.000↓",
+        "handicap": "受半球/一球降",
+        "away_water": "0.860↑",
+        "time": "12-29 16:48"
+      },
+      "init": {
+        "home_water": "2.030",
+        "handicap": "平手",
+        "away_water": "0.420",
+        "time": "12-20 18:37"
       }
     },
     {
