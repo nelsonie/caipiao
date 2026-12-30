@@ -8,8 +8,8 @@
     "away": "布伦特福德",
     "kickoff_cst": "2026-12-31 03:30",
     "spf": {
-      "win": "2.08",
-      "draw": "3.55",
+      "win": "2.12",
+      "draw": "3.45",
       "lost": "2.65"
     },
     "asia_main": {
@@ -24,7 +24,7 @@
       "lost": "1.59",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-30T03:40:06Z"
+    "fetched_at_utc": "2026-12-30T03:50:08Z"
   },
   "shuju": {
     "title": "考文垂VS布伦特福德(2026/2027英超)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.980↑",
         "handicap": "受半球/一球",
-        "away_water": "0.900↓",
-        "time": "12-30 11:05"
+        "away_water": "0.880↓",
+        "time": "12-30 11:49"
       },
       "init": {
         "home_water": "0.850",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.970↑",
-        "handicap": "受半球/一球",
-        "away_water": "0.970↓",
-        "time": "12-29 15:55"
-      },
-      "init": {
-        "home_water": "0.930",
-        "handicap": "受半球/一球",
-        "away_water": "1.010",
-        "time": "12-20 01:43"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "受半球/一球",
         "away_water": "0.980",
         "time": "12-20 02:36"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.970↑",
+        "handicap": "受半球/一球",
+        "away_water": "0.970↓",
+        "time": "12-29 15:55"
+      },
+      "init": {
+        "home_water": "0.930",
+        "handicap": "受半球/一球",
+        "away_water": "1.010",
+        "time": "12-20 01:43"
       }
     },
     {
