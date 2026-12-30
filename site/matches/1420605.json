@@ -24,7 +24,7 @@
       "lost": "1.35",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-30T13:40:09Z"
+    "fetched_at_utc": "2026-12-30T13:50:09Z"
   },
   "shuju": {
     "title": "富勒姆VS阿森纳(2026/2027英超)-数据分析-500彩票网",
@@ -718,29 +718,13 @@
         "home_water": "0.960↑",
         "handicap": "受一球",
         "away_water": "0.930↓",
-        "time": "12-30 21:32"
+        "time": "12-30 21:44"
       },
       "init": {
         "home_water": "0.850",
         "handicap": "受一球",
         "away_water": "0.970",
         "time": "12-24 19:03"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.910↓",
-        "handicap": "受一球",
-        "away_water": "0.890↑",
-        "time": "12-30 21:27"
-      },
-      "init": {
-        "home_water": "0.940",
-        "handicap": "受一球",
-        "away_water": "0.850",
-        "time": "12-20 02:22"
       }
     },
     {
@@ -757,6 +741,22 @@
         "handicap": "受半球/一球",
         "away_water": "0.710",
         "time": "12-20 01:43"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.910↓",
+        "handicap": "受一球",
+        "away_water": "0.880↑",
+        "time": "12-30 21:40"
+      },
+      "init": {
+        "home_water": "0.940",
+        "handicap": "受一球",
+        "away_water": "0.850",
+        "time": "12-20 02:22"
       }
     },
     {
@@ -782,7 +782,7 @@
         "home_water": "1.000↓",
         "handicap": "受一球降",
         "away_water": "0.940↑",
-        "time": "12-30 21:23"
+        "time": "12-30 21:44"
       },
       "init": {
         "home_water": "1.080",
@@ -1156,7 +1156,7 @@
       },
       "kelly": {
         "live": [
-          "0.82",
+          "0.81",
           "0.93",
           "1.00"
         ],
@@ -1660,7 +1660,7 @@
     {
       "cid": "651",
       "company": "利*",
-      "time": "2026-12-30 21:31:17",
+      "time": "2026-12-30 21:42:19",
       "odds": {
         "live": [
           "4.87",
