@@ -24,7 +24,7 @@
       "lost": "2.97",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-31T07:30:14Z"
+    "fetched_at_utc": "2026-12-31T07:40:09Z"
   },
   "shuju": {
     "title": "德比郡VS布莱克本(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.990↑",
-        "handicap": "平手/半球",
-        "away_water": "0.810↓",
-        "time": "12-31 09:49"
-      },
-      "init": {
-        "home_water": "0.850",
-        "handicap": "平手/半球",
-        "away_water": "0.940",
-        "time": "12-27 16:27"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "1.030",
         "time": "12-26 23:09"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.990↑",
+        "handicap": "平手/半球",
+        "away_water": "0.810↓",
+        "time": "12-31 15:34"
+      },
+      "init": {
+        "home_water": "0.850",
+        "handicap": "平手/半球",
+        "away_water": "0.940",
+        "time": "12-27 16:27"
       }
     },
     {
@@ -843,10 +843,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "1.050↑",
+        "home_water": "1.030↑",
         "handicap": "平手/半球",
-        "away_water": "0.830↓",
-        "time": "12-31 14:59"
+        "away_water": "0.850↓",
+        "time": "12-31 15:31"
       },
       "init": {
         "home_water": "0.850",
