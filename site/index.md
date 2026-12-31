@@ -1,15 +1,8 @@
 ---
-last_updated_utc: '2026-12-31T02:50:05Z'
-total_matches: 1
-leagues_covered:
-- 澳大利亚超级联赛
+last_updated_utc: '2026-12-31T03:00:05Z'
+total_matches: 0
+leagues_covered: []
 ---
 
 # 今日全部对阵
 
-
-## 澳大利亚超级联赛 (1)
-
-| 编号 | 日期 | 对阵 | 胜/平/负 | gameid |
-|---|---|---|---|---|
-| 4001 | 2026-12-31 星期四 | 中央海岸水手 vs 墨尔本城 | 2.06/3.40/2.78 | [1450907](matches/1450907.md) |
