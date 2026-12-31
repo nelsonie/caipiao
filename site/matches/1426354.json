@@ -24,7 +24,7 @@
       "lost": "1.97",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-31T13:50:30Z"
+    "fetched_at_utc": "2026-12-31T14:00:06Z"
   },
   "shuju": {
     "title": "米尔沃尔VS狼队(2026/2027英冠)-数据分析-500彩票网",
@@ -715,32 +715,16 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "1.060↑",
+        "home_water": "1.050",
         "handicap": "受平手/半球",
-        "away_water": "0.800↑",
-        "time": "12-31 20:34"
+        "away_water": "0.810↑",
+        "time": "12-31 21:53"
       },
       "init": {
         "home_water": "1.050",
         "handicap": "受平手/半球",
         "away_water": "0.780",
         "time": "12-31 02:25"
-      }
-    },
-    {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.550↓",
-        "handicap": "受半球/一球降",
-        "away_water": "1.210↑",
-        "time": "12-30 21:28"
-      },
-      "init": {
-        "home_water": "1.730",
-        "handicap": "平手",
-        "away_water": "0.400",
-        "time": "12-25 21:21"
       }
     },
     {
@@ -760,13 +744,29 @@
       }
     },
     {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.550↓",
+        "handicap": "受半球/一球降",
+        "away_water": "1.210↑",
+        "time": "12-30 21:28"
+      },
+      "init": {
+        "home_water": "1.730",
+        "handicap": "平手",
+        "away_water": "0.400",
+        "time": "12-25 21:21"
+      }
+    },
+    {
       "cid": "1055",
       "company": "P*********",
       "live": {
-        "home_water": "1.090↑",
+        "home_water": "1.080↑",
         "handicap": "受平手/半球升",
-        "away_water": "0.820↓",
-        "time": "12-31 20:34"
+        "away_water": "0.830↓",
+        "time": "12-31 21:53"
       },
       "init": {
         "home_water": "0.890",
@@ -1072,7 +1072,7 @@
     {
       "cid": "3",
       "company": "B*****",
-      "time": "2026-12-31 20:24:22",
+      "time": "2026-12-31 21:34:49",
       "odds": {
         "live": [
           "4.10",
