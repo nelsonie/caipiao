@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T10:30:20Z",
+  "last_updated_utc": "2026-12-31T10:40:11Z",
   "matches": [
     {
       "xml_id": "2043779",
@@ -38,24 +38,6 @@
       "away_team_id": "13280"
     },
     {
-      "xml_id": "2043827",
-      "matchnum": "5002",
-      "date": "2027-01-01",
-      "dayofweek": "星期五",
-      "league": "英格兰冠军联赛",
-      "home": "米尔沃尔",
-      "away": "伍尔弗汉普顿",
-      "spf_win": "1.63",
-      "spf_draw": "3.72",
-      "spf_lost": "3.90",
-      "spf_updated": "2026-12-31 13:35:41",
-      "gameid": "1426354",
-      "kickoff_cst": "2027-01-01 20:30",
-      "matchnum_label": "周五002",
-      "home_team_id": "1097",
-      "away_team_id": "978"
-    },
-    {
       "xml_id": "2043828",
       "matchnum": "5003",
       "date": "2027-01-01",
@@ -72,24 +54,6 @@
       "matchnum_label": "周五003",
       "home_team_id": "701",
       "away_team_id": "1163"
-    },
-    {
-      "xml_id": "2043829",
-      "matchnum": "5004",
-      "date": "2027-01-01",
-      "dayofweek": "星期五",
-      "league": "英格兰冠军联赛",
-      "home": "沃特福德",
-      "away": "女王公园巡游者",
-      "spf_win": "1.50",
-      "spf_draw": "4.00",
-      "spf_lost": "4.50",
-      "spf_updated": "2026-12-31 13:35:41",
-      "gameid": "1426360",
-      "kickoff_cst": "2027-01-01 23:00",
-      "matchnum_label": "周五004",
-      "home_team_id": "1274",
-      "away_team_id": "954"
     },
     {
       "xml_id": "2043830",
