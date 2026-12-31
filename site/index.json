@@ -1,4 +1,59 @@
 {
-  "last_updated_utc": "2026-12-31T03:00:05Z",
-  "matches": []
+  "last_updated_utc": "2026-12-31T03:10:06Z",
+  "matches": [
+    {
+      "xml_id": "2043779",
+      "matchnum": "4001",
+      "date": "2026-12-31",
+      "dayofweek": "星期四",
+      "league": "澳大利亚超级联赛",
+      "home": "中央海岸水手",
+      "away": "墨尔本城",
+      "spf_win": "2.06",
+      "spf_draw": "3.40",
+      "spf_lost": "2.78",
+      "spf_updated": "2026-12-31 10:39:41",
+      "gameid": "1450907",
+      "kickoff_cst": "2026-12-31 16:00",
+      "matchnum_label": "周四001",
+      "home_team_id": "3616",
+      "away_team_id": "6245"
+    },
+    {
+      "xml_id": "2043826",
+      "matchnum": "5001",
+      "date": "2027-01-01",
+      "dayofweek": "星期五",
+      "league": "澳大利亚超级联赛",
+      "home": "西悉尼漫步者",
+      "away": "麦克阿瑟FC",
+      "spf_win": "2.40",
+      "spf_draw": "3.65",
+      "spf_lost": "2.23",
+      "spf_updated": "2026-12-31 09:18:50",
+      "gameid": "1450908",
+      "kickoff_cst": "2027-01-01 16:00",
+      "matchnum_label": "周五001",
+      "home_team_id": "7014",
+      "away_team_id": "13280"
+    },
+    {
+      "xml_id": "2043834",
+      "matchnum": "5009",
+      "date": "2027-01-02",
+      "dayofweek": "星期六",
+      "league": "英格兰超级联赛",
+      "home": "利兹联",
+      "away": "埃弗顿",
+      "spf_win": "3.35",
+      "spf_draw": "3.25",
+      "spf_lost": "1.88",
+      "spf_updated": "2026-12-31 09:18:50",
+      "gameid": "1420629",
+      "kickoff_cst": "2027-01-02 04:00",
+      "matchnum_label": "周五009",
+      "home_team_id": "1015",
+      "away_team_id": "565"
+    }
+  ]
 }
