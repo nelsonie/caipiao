@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T10:10:12Z",
+  "last_updated_utc": "2026-12-31T10:20:11Z",
   "matches": [
     {
       "xml_id": "2043779",
@@ -18,24 +18,6 @@
       "matchnum_label": "周四001",
       "home_team_id": "3616",
       "away_team_id": "6245"
-    },
-    {
-      "xml_id": "2043826",
-      "matchnum": "5001",
-      "date": "2027-01-01",
-      "dayofweek": "星期五",
-      "league": "澳大利亚超级联赛",
-      "home": "西悉尼漫步者",
-      "away": "麦克阿瑟FC",
-      "spf_win": "2.40",
-      "spf_draw": "3.55",
-      "spf_lost": "2.27",
-      "spf_updated": "2026-12-31 12:54:38",
-      "gameid": "1450908",
-      "kickoff_cst": "2027-01-01 16:00",
-      "matchnum_label": "周五001",
-      "home_team_id": "7014",
-      "away_team_id": "13280"
     },
     {
       "xml_id": "2043827",
@@ -126,6 +108,42 @@
       "matchnum_label": "周五006",
       "home_team_id": "1332",
       "away_team_id": "704"
+    },
+    {
+      "xml_id": "2043832",
+      "matchnum": "5007",
+      "date": "2027-01-01",
+      "dayofweek": "星期五",
+      "league": "英格兰冠军联赛",
+      "home": "德比郡",
+      "away": "布莱克本",
+      "spf_win": "4.45",
+      "spf_draw": "3.72",
+      "spf_lost": "1.55",
+      "spf_updated": "2026-12-31 13:35:41",
+      "gameid": "1426348",
+      "kickoff_cst": "2027-01-01 23:00",
+      "matchnum_label": "周五007",
+      "home_team_id": "760",
+      "away_team_id": "723"
+    },
+    {
+      "xml_id": "2043833",
+      "matchnum": "5008",
+      "date": "2027-01-02",
+      "dayofweek": "星期六",
+      "league": "英格兰冠军联赛",
+      "home": "伯恩利",
+      "away": "谢菲尔德联",
+      "spf_win": "1.52",
+      "spf_draw": "3.90",
+      "spf_lost": "4.45",
+      "spf_updated": "2026-12-31 13:35:41",
+      "gameid": "1426345",
+      "kickoff_cst": "2027-01-02 01:30",
+      "matchnum_label": "周五008",
+      "home_team_id": "700",
+      "away_team_id": "1299"
     },
     {
       "xml_id": "2043834",
