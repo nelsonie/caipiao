@@ -9,8 +9,8 @@
     "kickoff_cst": "2027-01-01 16:00",
     "spf": {
       "win": "2.40",
-      "draw": "3.65",
-      "lost": "2.23"
+      "draw": "3.55",
+      "lost": "2.27"
     },
     "asia_main": {
       "handicap": "一球升",
@@ -24,7 +24,7 @@
       "lost": "4.45",
       "company": "官*"
     },
-    "fetched_at_utc": "2026-12-31T04:50:07Z"
+    "fetched_at_utc": "2026-12-31T05:00:05Z"
   },
   "shuju": {
     "title": "西悉尼漫步者VS麦克阿瑟FC(2026/2027澳超)-数据分析-500彩票网",
@@ -708,22 +708,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.930↑",
-        "handicap": "一球升",
-        "away_water": "0.860↓",
-        "time": "12-31 00:32"
-      },
-      "init": {
-        "home_water": "0.850",
-        "handicap": "半球/一球",
-        "away_water": "0.940",
-        "time": "12-20 19:28"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -737,6 +721,22 @@
         "handicap": "球半",
         "away_water": "0.520",
         "time": "12-20 18:37"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.930↑",
+        "handicap": "一球升",
+        "away_water": "0.860↓",
+        "time": "12-31 00:32"
+      },
+      "init": {
+        "home_water": "0.850",
+        "handicap": "半球/一球",
+        "away_water": "0.940",
+        "time": "12-20 19:28"
       }
     },
     {
@@ -839,10 +839,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "0.970↑",
         "handicap": "一球升",
-        "away_water": "0.900↓",
-        "time": "12-31 00:31"
+        "away_water": "0.910↓",
+        "time": "12-31 12:54"
       },
       "init": {
         "home_water": "0.880",
