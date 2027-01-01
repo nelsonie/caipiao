@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T00:20:11Z",
+  "last_updated_utc": "2027-01-01T00:30:11Z",
   "matches": [
     {
       "xml_id": "2043826",
@@ -126,24 +126,6 @@
       "matchnum_label": "周五007",
       "home_team_id": "760",
       "away_team_id": "723"
-    },
-    {
-      "xml_id": "2043833",
-      "matchnum": "5008",
-      "date": "2027-01-02",
-      "dayofweek": "星期六",
-      "league": "英格兰冠军联赛",
-      "home": "伯恩利",
-      "away": "谢菲尔德联",
-      "spf_win": "1.52",
-      "spf_draw": "3.90",
-      "spf_lost": "4.45",
-      "spf_updated": "2026-12-31 13:35:41",
-      "gameid": "1426345",
-      "kickoff_cst": "2027-01-02 01:30",
-      "matchnum_label": "周五008",
-      "home_team_id": "700",
-      "away_team_id": "1299"
     },
     {
       "xml_id": "2043834",
