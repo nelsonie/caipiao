@@ -24,7 +24,7 @@
       "lost": "4.03",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-01T10:50:18Z"
+    "fetched_at_utc": "2027-01-01T11:00:17Z"
   },
   "shuju": {
     "title": "墨尔本胜利VS珀斯光荣(2026/2027澳超)-数据分析-500彩票网",
@@ -708,22 +708,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.910↓",
-        "handicap": "半球/一球降",
-        "away_water": "0.940↑",
-        "time": "12-30 18:53"
-      },
-      "init": {
-        "home_water": "1.520",
-        "handicap": "球半",
-        "away_water": "0.570",
-        "time": "12-20 18:37"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -737,6 +721,22 @@
         "handicap": "一球",
         "away_water": "0.810",
         "time": "12-20 21:04"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.910↓",
+        "handicap": "半球/一球降",
+        "away_water": "0.940↑",
+        "time": "12-30 18:53"
+      },
+      "init": {
+        "home_water": "1.520",
+        "handicap": "球半",
+        "away_water": "0.570",
+        "time": "12-20 18:37"
       }
     },
     {
@@ -839,10 +839,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "1.020↑",
+        "home_water": "0.990",
         "handicap": "半球/一球降",
-        "away_water": "0.860↓",
-        "time": "01-01 09:55"
+        "away_water": "0.890",
+        "time": "01-01 18:54"
       },
       "init": {
         "home_water": "0.990",
