@@ -24,7 +24,7 @@
       "lost": "2.16",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-01T06:40:07Z"
+    "fetched_at_utc": "2027-01-01T06:50:06Z"
   },
   "shuju": {
     "title": "沃特福德VS女王公园巡游者(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "1.050↑",
-        "handicap": "平手升",
-        "away_water": "0.760↓",
-        "time": "01-01 14:27"
-      },
-      "init": {
-        "home_water": "1.010",
-        "handicap": "受平手/半球",
-        "away_water": "0.790",
-        "time": "12-27 16:21"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "0.480",
         "time": "12-25 23:27"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "1.050↑",
+        "handicap": "平手升",
+        "away_water": "0.760↓",
+        "time": "01-01 14:27"
+      },
+      "init": {
+        "home_water": "1.010",
+        "handicap": "受平手/半球",
+        "away_water": "0.790",
+        "time": "12-27 16:21"
       }
     },
     {
@@ -827,10 +827,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "1.060↑",
+        "home_water": "1.050↑",
         "handicap": "平手升",
-        "away_water": "0.760↓",
-        "time": "01-01 14:28"
+        "away_water": "0.770↓",
+        "time": "01-01 14:44"
       },
       "init": {
         "home_water": "0.780",
