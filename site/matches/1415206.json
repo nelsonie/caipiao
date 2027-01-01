@@ -24,7 +24,7 @@
       "lost": "4.05",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-01T13:00:24Z"
+    "fetched_at_utc": "2027-01-01T13:10:24Z"
   },
   "shuju": {
     "title": "里尔VS斯特拉斯堡(2026/2027法甲)-数据分析-500彩票网",
@@ -465,10 +465,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.930",
+        "home_water": "0.880↓",
         "handicap": "半球",
-        "away_water": "0.930",
-        "time": "12-31 00:23"
+        "away_water": "0.980↑",
+        "time": "01-01 21:00"
       },
       "init": {
         "home_water": "0.930",
@@ -526,22 +526,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.860↓",
-        "handicap": "半球",
-        "away_water": "0.930↑",
-        "time": "01-01 20:55"
-      },
-      "init": {
-        "home_water": "0.880",
-        "handicap": "半球",
-        "away_water": "0.920",
-        "time": "12-16 22:27"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -555,6 +539,22 @@
         "handicap": "半球/一球",
         "away_water": "0.890",
         "time": "12-07 20:38"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.860↓",
+        "handicap": "半球",
+        "away_water": "0.930↑",
+        "time": "01-01 20:55"
+      },
+      "init": {
+        "home_water": "0.880",
+        "handicap": "半球",
+        "away_water": "0.920",
+        "time": "12-16 22:27"
       }
     },
     {
@@ -870,7 +870,7 @@
     {
       "cid": "3",
       "company": "B*****",
-      "time": "2027-01-01 20:56:29",
+      "time": "2027-01-01 21:03:40",
       "odds": {
         "live": [
           "1.80",
