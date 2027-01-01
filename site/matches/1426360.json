@@ -8,9 +8,9 @@
     "away": "女王公园巡游者",
     "kickoff_cst": "2027-01-01 23:00",
     "spf": {
-      "win": "1.50",
-      "draw": "3.80",
-      "lost": "4.76"
+      "win": "1.48",
+      "draw": "3.91",
+      "lost": "4.80"
     },
     "asia_main": {
       "handicap": "受平手/半球升",
@@ -24,7 +24,7 @@
       "lost": "2.16",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-01T12:40:07Z"
+    "fetched_at_utc": "2027-01-01T12:50:07Z"
   },
   "shuju": {
     "title": "沃特福德VS女王公园巡游者(2026/2027英冠)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.800↓",
-        "handicap": "受平手/半球",
-        "away_water": "1.000↑",
-        "time": "01-01 19:51"
-      },
-      "init": {
-        "home_water": "1.010",
-        "handicap": "受平手/半球",
-        "away_water": "0.790",
-        "time": "12-27 16:21"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "0.480",
         "time": "12-25 23:27"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.790↓",
+        "handicap": "受平手/半球",
+        "away_water": "1.010↑",
+        "time": "01-01 20:40"
+      },
+      "init": {
+        "home_water": "1.010",
+        "handicap": "受平手/半球",
+        "away_water": "0.790",
+        "time": "12-27 16:21"
       }
     },
     {
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.820↓",
         "handicap": "受平手/半球",
-        "away_water": "1.070↑",
-        "time": "01-01 20:34"
+        "away_water": "1.080↑",
+        "time": "01-01 20:46"
       },
       "init": {
         "home_water": "0.870",
@@ -811,10 +811,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.820↓",
         "handicap": "受平手/半球",
-        "away_water": "1.070↑",
-        "time": "01-01 20:34"
+        "away_water": "1.080↑",
+        "time": "01-01 20:48"
       },
       "init": {
         "home_water": "0.870",
