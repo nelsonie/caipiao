@@ -24,7 +24,7 @@
       "lost": "2.60",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T07:10:11Z"
+    "fetched_at_utc": "2027-01-02T07:20:11Z"
   },
   "shuju": {
     "title": "莱万特VS巴伦西亚(2026/2027西甲)-数据分析-500彩票网",
@@ -745,16 +745,32 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "0.960↑",
+        "home_water": "0.970↑",
         "handicap": "平手",
-        "away_water": "0.920↓",
-        "time": "01-02 14:35"
+        "away_water": "0.910↓",
+        "time": "01-02 15:08"
       },
       "init": {
         "home_water": "0.860",
         "handicap": "平手",
         "away_water": "1.000",
         "time": "12-23 20:12"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.910↓",
+        "handicap": "平手降",
+        "away_water": "0.880↑",
+        "time": "01-02 15:10"
+      },
+      "init": {
+        "home_water": "1.060",
+        "handicap": "平手/半球",
+        "away_water": "0.760",
+        "time": "12-14 05:46"
       }
     },
     {
@@ -771,22 +787,6 @@
         "handicap": "平手",
         "away_water": "1.110",
         "time": "12-14 01:40"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.900↓",
-        "handicap": "平手降",
-        "away_water": "0.890↑",
-        "time": "01-02 15:06"
-      },
-      "init": {
-        "home_water": "1.060",
-        "handicap": "平手/半球",
-        "away_water": "0.760",
-        "time": "12-14 05:46"
       }
     },
     {
@@ -809,10 +809,10 @@
       "cid": "651",
       "company": "利*",
       "live": {
-        "home_water": "0.980↑",
+        "home_water": "1.000↑",
         "handicap": "平手",
-        "away_water": "0.950",
-        "time": "01-02 15:00"
+        "away_water": "0.930↓",
+        "time": "01-02 15:07"
       },
       "init": {
         "home_water": "0.950",
