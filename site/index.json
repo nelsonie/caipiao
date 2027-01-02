@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T04:00:39Z",
+  "last_updated_utc": "2027-01-02T04:10:40Z",
   "matches": [
     {
       "xml_id": "2043842",
@@ -261,10 +261,10 @@
       "league": "西班牙甲级联赛",
       "home": "皇家社会",
       "away": "奥萨苏纳",
-      "spf_win": "2.50",
-      "spf_draw": "3.45",
-      "spf_lost": "2.23",
-      "spf_updated": "2027-01-01 09:26:56",
+      "spf_win": "2.48",
+      "spf_draw": "3.38",
+      "spf_lost": "2.27",
+      "spf_updated": "2027-01-02 12:03:29",
       "gameid": "1428309",
       "kickoff_cst": "2027-01-03 01:30",
       "matchnum_label": "周六015",
@@ -416,24 +416,6 @@
       "away_team_id": "3619"
     },
     {
-      "xml_id": "2043865",
-      "matchnum": "7002",
-      "date": "2027-01-03",
-      "dayofweek": "星期天",
-      "league": "意大利甲级联赛",
-      "home": "国际米兰",
-      "away": "萨索洛",
-      "spf_win": "2.20",
-      "spf_draw": "4.20",
-      "spf_lost": "2.24",
-      "spf_updated": "2027-01-01 09:26:56",
-      "gameid": "1414316",
-      "kickoff_cst": "2027-01-03 19:30",
-      "matchnum_label": "周日002",
-      "home_team_id": "846",
-      "away_team_id": "3656"
-    },
-    {
       "xml_id": "2043866",
       "matchnum": "7003",
       "date": "2027-01-03",
@@ -470,22 +452,22 @@
       "away_team_id": "1137"
     },
     {
-      "xml_id": "2043868",
-      "matchnum": "7005",
+      "xml_id": "2043871",
+      "matchnum": "7008",
       "date": "2027-01-03",
       "dayofweek": "星期天",
-      "league": "意大利甲级联赛",
-      "home": "乌迪内斯",
-      "away": "亚特兰大",
-      "spf_win": "1.67",
-      "spf_draw": "3.75",
-      "spf_lost": "3.65",
+      "league": "葡萄牙超级联赛",
+      "home": "摩雷伦斯",
+      "away": "维塞乌",
+      "spf_win": "5.50",
+      "spf_draw": "3.80",
+      "spf_lost": "1.44",
       "spf_updated": "2027-01-01 09:26:56",
-      "gameid": "1414276",
-      "kickoff_cst": "2027-01-03 22:00",
-      "matchnum_label": "周日005",
-      "home_team_id": "1276",
-      "away_team_id": "1308"
+      "gameid": "1438275",
+      "kickoff_cst": "2027-01-03 23:30",
+      "matchnum_label": "周日008",
+      "home_team_id": "1110",
+      "away_team_id": "2174"
     },
     {
       "xml_id": "2043872",
@@ -504,24 +486,6 @@
       "matchnum_label": "周日009",
       "home_team_id": "4599",
       "away_team_id": "982"
-    },
-    {
-      "xml_id": "2043873",
-      "matchnum": "7010",
-      "date": "2027-01-04",
-      "dayofweek": "星期一",
-      "league": "法国甲级联赛",
-      "home": "里尔",
-      "away": "斯特拉斯堡",
-      "spf_win": "3.21",
-      "spf_draw": "3.35",
-      "spf_lost": "1.89",
-      "spf_updated": "2027-01-01 09:26:56",
-      "gameid": "1415206",
-      "kickoff_cst": "2027-01-04 00:15",
-      "matchnum_label": "周日010",
-      "home_team_id": "998",
-      "away_team_id": "1194"
     }
   ]
 }
