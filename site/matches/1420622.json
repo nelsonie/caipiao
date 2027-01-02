@@ -24,7 +24,7 @@
       "lost": "2.86",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T03:10:09Z"
+    "fetched_at_utc": "2027-01-02T03:20:11Z"
   },
   "shuju": {
     "title": "伯恩茅斯VS阿斯顿维拉(2026/2027英超)-数据分析-500彩票网",
@@ -715,16 +715,32 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "0.960↑",
+        "home_water": "0.970↑",
         "handicap": "平手/半球",
-        "away_water": "0.900",
-        "time": "01-02 10:32"
+        "away_water": "0.890↓",
+        "time": "01-02 11:12"
       },
       "init": {
         "home_water": "0.940",
         "handicap": "平手/半球",
         "away_water": "0.900",
         "time": "12-28 04:31"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.920↓",
+        "handicap": "平手/半球",
+        "away_water": "0.870↑",
+        "time": "01-02 11:17"
+      },
+      "init": {
+        "home_water": "0.980",
+        "handicap": "平手/半球",
+        "away_water": "0.810",
+        "time": "12-20 01:45"
       }
     },
     {
@@ -741,22 +757,6 @@
         "handicap": "平手/半球",
         "away_water": "0.830",
         "time": "12-18 21:04"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.920↓",
-        "handicap": "平手/半球",
-        "away_water": "0.870↑",
-        "time": "01-02 11:05"
-      },
-      "init": {
-        "home_water": "0.980",
-        "handicap": "平手/半球",
-        "away_water": "0.810",
-        "time": "12-20 01:45"
       }
     },
     {
@@ -779,10 +779,10 @@
       "cid": "651",
       "company": "利*",
       "live": {
-        "home_water": "1.000↓",
+        "home_water": "1.020↓",
         "handicap": "平手/半球",
-        "away_water": "0.900↑",
-        "time": "01-02 08:42"
+        "away_water": "0.880↑",
+        "time": "01-02 11:12"
       },
       "init": {
         "home_water": "1.050",
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "1.000↑",
+        "home_water": "0.990↑",
         "handicap": "平手/半球",
-        "away_water": "0.900",
-        "time": "01-02 11:04"
+        "away_water": "0.910↑",
+        "time": "01-02 11:16"
       },
       "init": {
         "home_water": "0.980",
@@ -827,10 +827,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "1.000↑",
+        "home_water": "0.990↑",
         "handicap": "平手/半球",
-        "away_water": "0.900",
-        "time": "01-02 11:04"
+        "away_water": "0.910↑",
+        "time": "01-02 11:16"
       },
       "init": {
         "home_water": "0.980",
@@ -1072,7 +1072,7 @@
     {
       "cid": "3",
       "company": "B*****",
-      "time": "2027-01-02 09:27:32",
+      "time": "2027-01-02 11:07:35",
       "odds": {
         "live": [
           "2.30",
