@@ -8,8 +8,8 @@
     "away": "奥萨苏纳",
     "kickoff_cst": "2027-01-03 01:30",
     "spf": {
-      "win": "2.45",
-      "draw": "3.34",
+      "win": "2.48",
+      "draw": "3.30",
       "lost": "2.32"
     },
     "asia_main": {
@@ -24,7 +24,7 @@
       "lost": "4.68",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T10:40:13Z"
+    "fetched_at_utc": "2027-01-02T10:50:13Z"
   },
   "shuju": {
     "title": "皇家社会VS奥萨苏纳(2026/2027西甲)-数据分析-500彩票网",
@@ -729,10 +729,10 @@
       "cid": "280",
       "company": "*冠",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.840↓",
         "handicap": "半球/一球",
-        "away_water": "1.060↑",
-        "time": "01-02 15:43"
+        "away_water": "1.050↑",
+        "time": "01-02 18:44"
       },
       "init": {
         "home_water": "1.000",
@@ -758,22 +758,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.790",
-        "handicap": "半球/一球升",
-        "away_water": "1.020↑",
-        "time": "01-02 18:16"
-      },
-      "init": {
-        "home_water": "0.790",
-        "handicap": "半球",
-        "away_water": "1.010",
-        "time": "12-14 06:00"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -787,6 +771,22 @@
         "handicap": "一球",
         "away_water": "0.550",
         "time": "12-14 01:40"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.790",
+        "handicap": "半球/一球升",
+        "away_water": "1.020↑",
+        "time": "01-02 18:16"
+      },
+      "init": {
+        "home_water": "0.790",
+        "handicap": "半球",
+        "away_water": "1.010",
+        "time": "12-14 06:00"
       }
     },
     {
