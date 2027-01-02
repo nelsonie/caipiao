@@ -24,7 +24,7 @@
       "lost": "2.70",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T11:40:06Z"
+    "fetched_at_utc": "2027-01-02T11:50:06Z"
   },
   "shuju": {
     "title": "卡利亚里VS热那亚(2026/2027意甲)-数据分析-500彩票网",
@@ -395,13 +395,8 @@
     },
     "lineup": {
       "home": {
-        "formation": "3-5-2",
+        "formation": "4-2-3-1",
         "starters": [
-          {
-            "number": null,
-            "name": "10 雅科波·法齐尼 前锋",
-            "position": null
-          },
           {
             "number": null,
             "name": "70 丹尼尔·马尔蒂尼 前锋",
@@ -409,17 +404,12 @@
           },
           {
             "number": null,
-            "name": "33 亚当·奥伯特 中场",
+            "name": "35 亚历山德罗·苏加梅莱 中场",
             "position": null
           },
           {
             "number": null,
-            "name": "4 亚历山德罗·罗马诺 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "6 哈里·温克斯 中场",
+            "name": "10 雅科波·法齐尼 中场",
             "position": null
           },
           {
@@ -429,7 +419,17 @@
           },
           {
             "number": null,
-            "name": "35 亚历山德罗·苏加梅莱 中场",
+            "name": "6 哈里·温克斯 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "4 亚历山德罗·罗马诺 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "33 亚当·奥伯特 后卫",
             "position": null
           },
           {
@@ -466,41 +466,6 @@
           },
           {
             "number": null,
-            "name": "32 伊万·苏列夫 中场",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "28 菅原由势 后卫",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "12 艾伦·谢利 守门员",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "23 鲍里斯·拉德诺维奇 守门员",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "31 保罗·门迪 前锋",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "38 埃诺克·马瓦萨·恩卡齐 后卫",
-            "position": null
-          },
-          {
-            "number": null,
-            "name": "79 亚尼斯·莫辛 中场",
-            "position": null
-          },
-          {
-            "number": null,
             "name": "3 里亚德·伊德里西 后卫",
             "position": null
           },
@@ -521,12 +486,47 @@
           },
           {
             "number": null,
+            "name": "38 埃诺克·马瓦萨·恩卡齐 后卫",
+            "position": null
+          },
+          {
+            "number": null,
             "name": "24 朱塞佩·奥雷利奥 后卫",
             "position": null
           },
           {
             "number": null,
+            "name": "31 保罗·门迪 前锋",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "79 亚尼斯·莫辛 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "12 艾伦·谢利 守门员",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "28 菅原由势 后卫",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "32 伊万·苏列夫 中场",
+            "position": null
+          },
+          {
+            "number": null,
             "name": "30 德米·阿卡拉基里 中场",
+            "position": null
+          },
+          {
+            "number": null,
+            "name": "23 鲍里斯·拉德诺维奇 守门员",
             "position": null
           }
         ],
