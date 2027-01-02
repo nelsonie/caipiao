@@ -24,7 +24,7 @@
       "lost": "1.40",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T10:00:27Z"
+    "fetched_at_utc": "2027-01-02T10:10:25Z"
   },
   "shuju": {
     "title": "朗斯VS巴黎圣日耳曼(2026/2027法甲)-数据分析-500彩票网",
@@ -718,6 +718,22 @@
       }
     },
     {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.900↓",
+        "handicap": "受一球",
+        "away_water": "0.920↑",
+        "time": "01-02 18:04"
+      },
+      "init": {
+        "home_water": "1.000",
+        "handicap": "受一球",
+        "away_water": "0.830",
+        "time": "12-07 20:34"
+      }
+    },
+    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -731,22 +747,6 @@
         "handicap": "受一球",
         "away_water": "0.990",
         "time": "12-17 04:24"
-      }
-    },
-    {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.740↓",
-        "handicap": "受一球/球半降",
-        "away_water": "1.270↑",
-        "time": "01-02 17:32"
-      },
-      "init": {
-        "home_water": "1.000",
-        "handicap": "受一球",
-        "away_water": "0.830",
-        "time": "12-07 20:34"
       }
     },
     {

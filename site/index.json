@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T10:00:35Z",
+  "last_updated_utc": "2027-01-02T10:10:27Z",
   "matches": [
     {
       "xml_id": "2043842",
@@ -92,24 +92,6 @@
       "away_team_id": "1249"
     },
     {
-      "xml_id": "2043847",
-      "matchnum": "6006",
-      "date": "2027-01-02",
-      "dayofweek": "星期六",
-      "league": "英格兰超级联赛",
-      "home": "阿森纳",
-      "away": "伊普斯维奇",
-      "spf_win": "2.04",
-      "spf_draw": "3.75",
-      "spf_lost": "2.62",
-      "spf_updated": "2027-01-02 13:38:40",
-      "gameid": "1420621",
-      "kickoff_cst": "2027-01-02 23:00",
-      "matchnum_label": "周六006",
-      "home_team_id": "554",
-      "away_team_id": "1314"
-    },
-    {
       "xml_id": "2043848",
       "matchnum": "6007",
       "date": "2027-01-02",
@@ -189,10 +171,10 @@
       "league": "西班牙甲级联赛",
       "home": "莱万特",
       "away": "巴伦西亚",
-      "spf_win": "5.95",
+      "spf_win": "6.15",
       "spf_draw": "4.35",
-      "spf_lost": "1.35",
-      "spf_updated": "2027-01-02 15:53:16",
+      "spf_lost": "1.34",
+      "spf_updated": "2027-01-02 17:56:34",
       "gameid": "1428304",
       "kickoff_cst": "2027-01-02 23:15",
       "matchnum_label": "周六011",
@@ -434,6 +416,24 @@
       "away_team_id": "3656"
     },
     {
+      "xml_id": "2043866",
+      "matchnum": "7003",
+      "date": "2027-01-03",
+      "dayofweek": "星期天",
+      "league": "西班牙甲级联赛",
+      "home": "比利亚雷亚尔",
+      "away": "塞维利亚",
+      "spf_win": "3.25",
+      "spf_draw": "3.65",
+      "spf_lost": "1.80",
+      "spf_updated": "2027-01-01 09:26:56",
+      "gameid": "1428310",
+      "kickoff_cst": "2027-01-03 21:00",
+      "matchnum_label": "周日003",
+      "home_team_id": "683",
+      "away_team_id": "464"
+    },
+    {
       "xml_id": "2043867",
       "matchnum": "7004",
       "date": "2027-01-03",
@@ -506,6 +506,24 @@
       "away_team_id": "997"
     },
     {
+      "xml_id": "2043871",
+      "matchnum": "7008",
+      "date": "2027-01-03",
+      "dayofweek": "星期天",
+      "league": "葡萄牙超级联赛",
+      "home": "摩雷伦斯",
+      "away": "维塞乌",
+      "spf_win": "5.50",
+      "spf_draw": "3.80",
+      "spf_lost": "1.44",
+      "spf_updated": "2027-01-01 09:26:56",
+      "gameid": "1438275",
+      "kickoff_cst": "2027-01-03 23:30",
+      "matchnum_label": "周日008",
+      "home_team_id": "1110",
+      "away_team_id": "2174"
+    },
+    {
       "xml_id": "2043872",
       "matchnum": "7009",
       "date": "2027-01-04",
@@ -522,24 +540,6 @@
       "matchnum_label": "周日009",
       "home_team_id": "4599",
       "away_team_id": "982"
-    },
-    {
-      "xml_id": "2043873",
-      "matchnum": "7010",
-      "date": "2027-01-04",
-      "dayofweek": "星期一",
-      "league": "法国甲级联赛",
-      "home": "里尔",
-      "away": "斯特拉斯堡",
-      "spf_win": "3.21",
-      "spf_draw": "3.35",
-      "spf_lost": "1.89",
-      "spf_updated": "2027-01-01 09:26:56",
-      "gameid": "1415206",
-      "kickoff_cst": "2027-01-04 00:15",
-      "matchnum_label": "周日010",
-      "home_team_id": "998",
-      "away_team_id": "1194"
     },
     {
       "xml_id": "2043874",
@@ -756,6 +756,24 @@
       "matchnum_label": "周一004",
       "home_team_id": "673",
       "away_team_id": "542"
+    },
+    {
+      "xml_id": "2043886",
+      "matchnum": "1005",
+      "date": "2027-01-05",
+      "dayofweek": "星期二",
+      "league": "葡萄牙超级联赛",
+      "home": "埃斯托里尔",
+      "away": "马里迪莫",
+      "spf_win": "4.30",
+      "spf_draw": "3.70",
+      "spf_lost": "1.57",
+      "spf_updated": "2027-01-02 09:33:55",
+      "gameid": "1438184",
+      "kickoff_cst": "2027-01-05 04:15",
+      "matchnum_label": "周一005",
+      "home_team_id": "1616",
+      "away_team_id": "1050"
     }
   ]
 }
