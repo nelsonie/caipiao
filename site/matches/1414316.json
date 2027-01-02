@@ -24,7 +24,7 @@
       "lost": "10.00",
       "company": "威***"
     },
-    "fetched_at_utc": "2027-01-02T11:30:18Z"
+    "fetched_at_utc": "2027-01-02T11:40:17Z"
   },
   "shuju": {
     "title": "国际米兰VS萨索洛(2026/2027意甲)-数据分析-500彩票网",
@@ -778,22 +778,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.820↓",
-        "handicap": "球半/两球降",
-        "away_water": "1.150↑",
-        "time": "01-02 15:47"
-      },
-      "init": {
-        "home_water": "0.940",
-        "handicap": "两球",
-        "away_water": "0.880",
-        "time": "12-13 19:36"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -807,6 +791,22 @@
         "handicap": "两球",
         "away_water": "0.830",
         "time": "12-26 20:06"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.820↓",
+        "handicap": "球半/两球降",
+        "away_water": "1.150↑",
+        "time": "01-02 15:47"
+      },
+      "init": {
+        "home_water": "0.940",
+        "handicap": "两球",
+        "away_water": "0.880",
+        "time": "12-13 19:36"
       }
     },
     {
@@ -909,10 +909,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "1.050↑",
+        "home_water": "1.060↑",
         "handicap": "两球",
-        "away_water": "0.830↓",
-        "time": "01-02 18:38"
+        "away_water": "0.840↓",
+        "time": "01-02 19:34"
       },
       "init": {
         "home_water": "0.960",
