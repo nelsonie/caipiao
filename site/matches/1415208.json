@@ -24,7 +24,7 @@
       "lost": "3.62",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T11:50:15Z"
+    "fetched_at_utc": "2027-01-02T12:00:16Z"
   },
   "shuju": {
     "title": "摩纳哥VS尼斯(2026/2027法甲)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "1.030↑",
+        "home_water": "1.050↑",
         "handicap": "半球",
-        "away_water": "0.830↓",
-        "time": "01-02 19:41"
+        "away_water": "0.800↓",
+        "time": "01-02 19:51"
       },
       "init": {
         "home_water": "0.950",
@@ -728,6 +728,22 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "1.030↑",
+        "handicap": "半球",
+        "away_water": "0.780↓",
+        "time": "01-02 19:58"
+      },
+      "init": {
+        "home_water": "0.920",
+        "handicap": "半球",
+        "away_water": "0.870",
+        "time": "12-16 18:05"
+      }
+    },
+    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -741,22 +757,6 @@
         "handicap": "半球/一球",
         "away_water": "0.950",
         "time": "12-07 20:36"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "1.030↑",
-        "handicap": "半球",
-        "away_water": "0.770↓",
-        "time": "01-02 19:34"
-      },
-      "init": {
-        "home_water": "0.920",
-        "handicap": "半球",
-        "away_water": "0.870",
-        "time": "12-16 18:05"
       }
     },
     {
