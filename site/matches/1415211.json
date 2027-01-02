@@ -24,7 +24,7 @@
       "lost": "1.77",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T11:00:14Z"
+    "fetched_at_utc": "2027-01-02T11:10:15Z"
   },
   "shuju": {
     "title": "特鲁瓦VS雷恩(2026/2027法甲)-数据分析-500彩票网",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.850↑",
-        "handicap": "受半球",
-        "away_water": "0.940↓",
-        "time": "01-02 18:12"
-      },
-      "init": {
-        "home_water": "0.840",
-        "handicap": "受半球",
-        "away_water": "0.950",
-        "time": "12-16 18:26"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -760,13 +744,29 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.850↑",
+        "handicap": "受半球",
+        "away_water": "0.940↓",
+        "time": "01-02 18:12"
+      },
+      "init": {
+        "home_water": "0.840",
+        "handicap": "受半球",
+        "away_water": "0.950",
+        "time": "12-16 18:26"
+      }
+    },
+    {
       "cid": "1055",
       "company": "P*********",
       "live": {
-        "home_water": "0.910↑",
+        "home_water": "0.920↑",
         "handicap": "受半球",
         "away_water": "1.010↑",
-        "time": "01-02 18:05"
+        "time": "01-02 19:08"
       },
       "init": {
         "home_water": "0.870",
@@ -795,10 +795,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.910↓",
+        "home_water": "0.920↓",
         "handicap": "受半球降",
-        "away_water": "1.010↑",
-        "time": "01-02 18:12"
+        "away_water": "1.000↑",
+        "time": "01-02 19:08"
       },
       "init": {
         "home_water": "1.050",
