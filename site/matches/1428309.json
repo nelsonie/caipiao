@@ -24,7 +24,7 @@
       "lost": "4.68",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T08:50:13Z"
+    "fetched_at_utc": "2027-01-02T09:00:12Z"
   },
   "shuju": {
     "title": "皇家社会VS奥萨苏纳(2026/2027西甲)-数据分析-500彩票网",
@@ -697,10 +697,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.830↓",
+        "home_water": "0.800↓",
         "handicap": "半球/一球",
-        "away_water": "1.030↑",
-        "time": "01-02 15:05"
+        "away_water": "1.050↑",
+        "time": "01-02 16:57"
       },
       "init": {
         "home_water": "0.980",
@@ -758,22 +758,6 @@
       }
     },
     {
-      "cid": "1484",
-      "company": "o***",
-      "live": {
-        "home_water": "0.850↓",
-        "handicap": "半球/一球降",
-        "away_water": "1.100↑",
-        "time": "12-29 15:42"
-      },
-      "init": {
-        "home_water": "1.460",
-        "handicap": "一球",
-        "away_water": "0.550",
-        "time": "12-14 01:40"
-      }
-    },
-    {
       "cid": "6",
       "company": "伟*",
       "live": {
@@ -787,6 +771,22 @@
         "handicap": "半球",
         "away_water": "1.010",
         "time": "12-14 06:00"
+      }
+    },
+    {
+      "cid": "1484",
+      "company": "o***",
+      "live": {
+        "home_water": "0.850↓",
+        "handicap": "半球/一球降",
+        "away_water": "1.100↑",
+        "time": "12-29 15:42"
+      },
+      "init": {
+        "home_water": "1.460",
+        "handicap": "一球",
+        "away_water": "0.550",
+        "time": "12-14 01:40"
       }
     },
     {
@@ -825,10 +825,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.860↓",
+        "home_water": "0.850↓",
         "handicap": "半球/一球",
-        "away_water": "1.070↑",
-        "time": "01-02 16:44"
+        "away_water": "1.080↑",
+        "time": "01-02 16:57"
       },
       "init": {
         "home_water": "1.010",
@@ -857,10 +857,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.860↓",
+        "home_water": "0.850↓",
         "handicap": "半球/一球",
-        "away_water": "1.070↑",
-        "time": "01-02 16:42"
+        "away_water": "1.080↑",
+        "time": "01-02 16:58"
       },
       "init": {
         "home_water": "1.000",
