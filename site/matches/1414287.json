@@ -24,7 +24,7 @@
       "lost": "3.25",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T04:40:10Z"
+    "fetched_at_utc": "2027-01-02T04:50:10Z"
   },
   "shuju": {
     "title": "都灵VS威尼斯(2026/2027意甲)-数据分析-500彩票网",
@@ -707,10 +707,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.930↓",
+        "home_water": "0.950↓",
         "handicap": "平手/半球",
-        "away_water": "0.930↑",
-        "time": "01-02 11:23"
+        "away_water": "0.900↑",
+        "time": "01-02 12:47"
       },
       "init": {
         "home_water": "1.000",
@@ -739,10 +739,10 @@
       "cid": "280",
       "company": "*冠",
       "live": {
-        "home_water": "0.950↓",
+        "home_water": "0.960↓",
         "handicap": "平手/半球",
-        "away_water": "0.940↑",
-        "time": "01-02 12:04"
+        "away_water": "0.930↑",
+        "time": "01-02 12:45"
       },
       "init": {
         "home_water": "1.020",
@@ -755,32 +755,16 @@
       "cid": "9",
       "company": "易**",
       "live": {
-        "home_water": "0.940↓",
+        "home_water": "0.950",
         "handicap": "平手/半球",
-        "away_water": "0.940↑",
-        "time": "01-02 12:06"
+        "away_water": "0.920↑",
+        "time": "01-02 12:43"
       },
       "init": {
         "home_water": "0.950",
         "handicap": "平手/半球",
         "away_water": "0.910",
         "time": "12-24 16:37"
-      }
-    },
-    {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.920↑",
-        "handicap": "平手/半球",
-        "away_water": "0.870↓",
-        "time": "01-02 12:12"
-      },
-      "init": {
-        "home_water": "0.910",
-        "handicap": "平手/半球",
-        "away_water": "0.880",
-        "time": "12-25 22:36"
       }
     },
     {
@@ -797,6 +781,22 @@
         "handicap": "平手/半球",
         "away_water": "0.840",
         "time": "12-13 19:27"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.920↑",
+        "handicap": "平手/半球",
+        "away_water": "0.870↓",
+        "time": "01-02 12:12"
+      },
+      "init": {
+        "home_water": "0.910",
+        "handicap": "平手/半球",
+        "away_water": "0.880",
+        "time": "12-25 22:36"
       }
     },
     {
@@ -819,10 +819,10 @@
       "cid": "651",
       "company": "利*",
       "live": {
-        "home_water": "0.940↓",
+        "home_water": "0.970↓",
         "handicap": "平手/半球",
-        "away_water": "0.980↑",
-        "time": "01-02 12:07"
+        "away_water": "0.950↑",
+        "time": "01-02 12:44"
       },
       "init": {
         "home_water": "1.050",
@@ -835,10 +835,10 @@
       "cid": "140",
       "company": "M*************",
       "live": {
-        "home_water": "0.990↓",
+        "home_water": "0.970↓",
         "handicap": "平手/半球",
-        "away_water": "0.930↑",
-        "time": "01-02 12:06"
+        "away_water": "0.950↑",
+        "time": "01-02 12:44"
       },
       "init": {
         "home_water": "1.040",
@@ -867,10 +867,10 @@
       "cid": "502",
       "company": "1**********",
       "live": {
-        "home_water": "0.990↓",
+        "home_water": "0.970↓",
         "handicap": "平手/半球",
-        "away_water": "0.930↑",
-        "time": "01-02 12:05"
+        "away_water": "0.950↑",
+        "time": "01-02 12:45"
       },
       "init": {
         "home_water": "1.050",
@@ -883,10 +883,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.940",
+        "home_water": "0.930↓",
         "handicap": "平手/半球",
         "away_water": "0.870↑",
-        "time": "01-02 12:06"
+        "time": "01-02 12:43"
       },
       "init": {
         "home_water": "0.940",
@@ -899,10 +899,10 @@
       "cid": "537",
       "company": "W**********",
       "live": {
-        "home_water": "0.970↓",
+        "home_water": "0.960↓",
         "handicap": "平手/半球",
-        "away_water": "0.930↑",
-        "time": "01-02 12:18"
+        "away_water": "0.940↑",
+        "time": "01-02 12:42"
       },
       "init": {
         "home_water": "1.020",
