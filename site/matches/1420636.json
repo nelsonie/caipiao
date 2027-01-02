@@ -24,7 +24,7 @@
       "lost": "3.70",
       "company": "官*"
     },
-    "fetched_at_utc": "2027-01-02T05:50:10Z"
+    "fetched_at_utc": "2027-01-02T06:00:10Z"
   },
   "shuju": {
     "title": "诺丁汉森林VS富勒姆(2026/2027英超)-数据分析-500彩票网",
@@ -667,10 +667,10 @@
       "cid": "3",
       "company": "B*****",
       "live": {
-        "home_water": "0.880↓",
+        "home_water": "0.850↓",
         "handicap": "半球",
-        "away_water": "0.980↑",
-        "time": "01-02 08:28"
+        "away_water": "1.000↑",
+        "time": "01-02 13:51"
       },
       "init": {
         "home_water": "0.980",
@@ -728,22 +728,6 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.860↓",
-        "handicap": "半球",
-        "away_water": "0.930↑",
-        "time": "01-02 13:29"
-      },
-      "init": {
-        "home_water": "1.000",
-        "handicap": "半球",
-        "away_water": "0.800",
-        "time": "12-27 02:20"
-      }
-    },
-    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -757,6 +741,22 @@
         "handicap": "平手",
         "away_water": "1.820",
         "time": "12-27 01:56"
+      }
+    },
+    {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.860↓",
+        "handicap": "半球",
+        "away_water": "0.930↑",
+        "time": "01-02 13:29"
+      },
+      "init": {
+        "home_water": "1.000",
+        "handicap": "半球",
+        "away_water": "0.800",
+        "time": "12-27 02:20"
       }
     },
     {
