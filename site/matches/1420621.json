@@ -24,7 +24,7 @@
       "lost": "15.00",
       "company": "威***"
     },
-    "fetched_at_utc": "2027-01-02T04:50:08Z"
+    "fetched_at_utc": "2027-01-02T05:00:08Z"
   },
   "shuju": {
     "title": "阿森纳VS伊普斯维奇(2026/2027英超)-数据分析-500彩票网",
@@ -728,6 +728,22 @@
       }
     },
     {
+      "cid": "6",
+      "company": "伟*",
+      "live": {
+        "home_water": "0.930↑",
+        "handicap": "两球/两球半",
+        "away_water": "0.860↓",
+        "time": "01-02 12:51"
+      },
+      "init": {
+        "home_water": "0.880",
+        "handicap": "两球/两球半",
+        "away_water": "0.910",
+        "time": "12-27 01:55"
+      }
+    },
+    {
       "cid": "1484",
       "company": "o***",
       "live": {
@@ -744,29 +760,13 @@
       }
     },
     {
-      "cid": "6",
-      "company": "伟*",
-      "live": {
-        "home_water": "0.940↑",
-        "handicap": "两球/两球半",
-        "away_water": "0.850↓",
-        "time": "01-02 12:33"
-      },
-      "init": {
-        "home_water": "0.880",
-        "handicap": "两球/两球半",
-        "away_water": "0.910",
-        "time": "12-27 01:55"
-      }
-    },
-    {
       "cid": "1055",
       "company": "P*********",
       "live": {
-        "home_water": "0.970↑",
+        "home_water": "0.960↑",
         "handicap": "两球/两球半升",
         "away_water": "0.920↑",
-        "time": "01-02 11:58"
+        "time": "01-02 12:59"
       },
       "init": {
         "home_water": "0.900",
@@ -843,10 +843,10 @@
       "cid": "863",
       "company": "1****",
       "live": {
-        "home_water": "0.950↑",
+        "home_water": "0.940↑",
         "handicap": "两球/两球半",
-        "away_water": "0.850↓",
-        "time": "01-02 12:33"
+        "away_water": "0.860↓",
+        "time": "01-02 12:49"
       },
       "init": {
         "home_water": "0.850",
